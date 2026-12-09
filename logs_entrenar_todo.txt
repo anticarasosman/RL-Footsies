@@ -1,0 +1,40 @@
+nohup: ignoring input
+07/12 14:15  Semillas: 1 2 3
+07/12 14:15  Ya existe ppo_vs_aleatorio_s1, lo salto
+07/12 14:15  Ya existe dreamer_vs_aleatorio_s1, lo salto
+07/12 14:15  Empieza dreamer_selfplay_s1
+07/12 14:15  Ya existe ppo_selfplay_s1, lo salto
+07/12 14:15  Ya existe ppo_liga_s1, lo salto
+07/12 14:15  Empieza ppo_vs_aleatorio_s2
+07/12 14:40  Termina ppo_vs_aleatorio_s2
+07/12 14:40  Empieza ppo_selfplay_s2
+07/12 15:03  Termina ppo_selfplay_s2
+07/12 15:03  Empieza ppo_liga_s2
+07/12 15:11  Termina dreamer_selfplay_s1
+07/12 15:11  Ya existe dreamer_liga_s1, lo salto
+07/12 15:11  Empieza dreamer_vs_aleatorio_s2
+07/12 15:44  Termina ppo_liga_s2
+07/12 15:44  Empieza ppo_vs_aleatorio_s3
+07/12 16:25  Termina ppo_vs_aleatorio_s3
+07/12 16:25  Empieza ppo_selfplay_s3
+07/12 17:10  Termina ppo_selfplay_s3
+07/12 17:10  Empieza ppo_liga_s3
+07/12 17:15  Termina dreamer_vs_aleatorio_s2
+07/12 17:15  Empieza dreamer_selfplay_s2
+07/12 17:53  Termina ppo_liga_s3
+07/12 17:53  Empieza coentrenamiento s1
+07/12 19:36  Termina dreamer_selfplay_s2
+07/12 19:36  Empieza dreamer_liga_s2
+07/12 20:25  Termina coentrenamiento s1
+07/12 20:25  Empieza coentrenamiento s2
+07/12 20:30  Termina dreamer_liga_s2
+07/12 20:30  Empieza dreamer_vs_aleatorio_s3
+07/12 21:13  Termina dreamer_vs_aleatorio_s3
+07/12 21:13  Empieza dreamer_selfplay_s3
+07/12 21:41  Termina coentrenamiento s2
+07/12 21:41  Empieza coentrenamiento s3
+07/12 21:57  Termina dreamer_selfplay_s3
+07/12 21:57  Empieza dreamer_liga_s3
+07/12 22:41  Termina dreamer_liga_s3
+07/12 22:50  Termina coentrenamiento s3
+07/12 22:50  Listo. Siguiente paso:  python torneo.py --semilla N  (para cada semilla)

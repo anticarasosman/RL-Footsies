@@ -1,0 +1,291 @@
+Entrenando dreamer en modo liga, semilla 1, 1000 iteraciones → dreamer_liga_s1
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '36321']
+Launched headless footsies binary on port 36321.
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '38309']
+Launched headless footsies binary on port 38309.
+Dreamer en cuda, 702,304 parámetros
+   [eval it    0] vs aleatorio                | como p1  50.9% | como p2  44.4% | total  47.7% | 111 partidas (0 empates)
+   [eval it    0] vs PPOambosLadosVSRandom    | como p1  13.2% | como p2  11.8% | total  12.5% | 393 partidas (0 empates)
+Iteración   10 | vs rival de entrenamiento: como p1  44.7% | como p2  54.3% | total  49.3% | 73 partidas (0 empates) | perdida_modelo 9.8348 | acierto_recompensa 0.0000 | recompensa_imaginada_max 0.0001 | entropia 2.1743 | retorno 0.0005 | 0.01M pasos | 0.4 min
+               liga: 1 fotos, rival actual 3x / antiguo 7x
+Iteración   20 | vs rival de entrenamiento: como p1  46.2% | como p2  54.3% | total  50.0% | 74 partidas (0 empates) | perdida_modelo 7.9901 | acierto_recompensa 0.0000 | recompensa_imaginada_max 0.0004 | entropia 2.1840 | retorno 0.0022 | 0.02M pasos | 0.8 min
+               liga: 2 fotos, rival actual 6x / antiguo 4x
+   [eval it   25] vs aleatorio                | como p1  57.8% | como p2  45.5% | total  51.7% | 89 partidas (0 empates)
+   [eval it   25] vs PPOambosLadosVSRandom    | como p1  13.6% | como p2  15.7% | total  14.7% | 361 partidas (0 empates)
+Iteración   30 | vs rival de entrenamiento: como p1  51.7% | como p2  41.7% | total  47.2% | 53 partidas (0 empates) | perdida_modelo 6.5514 | acierto_recompensa -0.0002 | recompensa_imaginada_max 0.0006 | entropia 2.1866 | retorno -0.0028 | 0.03M pasos | 1.4 min
+               liga: 3 fotos, rival actual 4x / antiguo 6x
+Iteración   40 | vs rival de entrenamiento: como p1  57.7% | como p2  51.3% | total  53.8% | 65 partidas (0 empates) | perdida_modelo 5.8126 | acierto_recompensa 0.0001 | recompensa_imaginada_max 0.0004 | entropia 2.1829 | retorno 0.0021 | 0.04M pasos | 1.8 min
+               liga: 4 fotos, rival actual 4x / antiguo 6x
+Iteración   50 | vs rival de entrenamiento: como p1  65.5% | como p2  51.4% | total  57.8% | 64 partidas (0 empates) | perdida_modelo 5.0881 | acierto_recompensa 0.0000 | recompensa_imaginada_max 0.0004 | entropia 2.1852 | retorno 0.0026 | 0.05M pasos | 2.2 min
+               liga: 5 fotos, rival actual 4x / antiguo 6x
+   [eval it   50] vs aleatorio                | como p1  51.4% | como p2  51.0% | total  51.1% | 88 partidas (0 empates)
+   [eval it   50] vs PPOambosLadosVSRandom    | como p1  15.1% | como p2  14.7% | total  14.9% | 375 partidas (0 empates)
+Iteración   60 | vs rival de entrenamiento: como p1  54.5% | como p2  66.7% | total  60.9% | 69 partidas (0 empates) | perdida_modelo 4.4845 | acierto_recompensa -0.0001 | recompensa_imaginada_max 0.0004 | entropia 2.1886 | retorno 0.0031 | 0.06M pasos | 2.7 min
+               liga: 6 fotos, rival actual 6x / antiguo 4x
+Iteración   70 | vs rival de entrenamiento: como p1  48.7% | como p2  66.7% | total  56.1% | 66 partidas (0 empates) | perdida_modelo 4.4574 | acierto_recompensa 0.0001 | recompensa_imaginada_max 0.0006 | entropia 2.1881 | retorno 0.0050 | 0.07M pasos | 3.2 min
+               liga: 7 fotos, rival actual 7x / antiguo 3x
+   [eval it   75] vs aleatorio                | como p1  36.7% | como p2  53.8% | total  44.3% | 88 partidas (0 empates)
+   [eval it   75] vs PPOambosLadosVSRandom    | como p1  14.1% | como p2  11.4% | total  12.7% | 403 partidas (0 empates)
+Iteración   80 | vs rival de entrenamiento: como p1  33.3% | como p2  42.9% | total  38.7% | 62 partidas (0 empates) | perdida_modelo 4.2964 | acierto_recompensa -0.0000 | recompensa_imaginada_max 0.0002 | entropia 2.1906 | retorno 0.0048 | 0.08M pasos | 3.7 min
+               liga: 8 fotos, rival actual 4x / antiguo 6x
+Iteración   90 | vs rival de entrenamiento: como p1  39.3% | como p2  54.5% | total  47.5% | 61 partidas (0 empates) | perdida_modelo 4.5749 | acierto_recompensa 0.0001 | recompensa_imaginada_max 0.0006 | entropia 2.1900 | retorno 0.0072 | 0.09M pasos | 4.2 min
+               liga: 9 fotos, rival actual 6x / antiguo 4x
+Iteración  100 | vs rival de entrenamiento: como p1  68.0% | como p2  37.9% | total  51.9% | 54 partidas (0 empates) | perdida_modelo 4.2154 | acierto_recompensa 0.0000 | recompensa_imaginada_max 0.0008 | entropia 2.1882 | retorno 0.0114 | 0.10M pasos | 4.6 min
+               liga: 10 fotos, rival actual 5x / antiguo 5x
+   [eval it  100] vs aleatorio                | como p1  39.5% | como p2  55.8% | total  48.1% | 81 partidas (0 empates)
+   [eval it  100] vs PPOambosLadosVSRandom    | como p1  14.3% | como p2  12.4% | total  13.3% | 368 partidas (0 empates)
+Iteración  110 | vs rival de entrenamiento: como p1  50.0% | como p2  42.9% | total  47.4% | 57 partidas (0 empates) | perdida_modelo 3.9683 | acierto_recompensa -0.0001 | recompensa_imaginada_max 0.0005 | entropia 2.1899 | retorno 0.0089 | 0.11M pasos | 5.2 min
+               liga: 11 fotos, rival actual 6x / antiguo 4x
+Iteración  120 | vs rival de entrenamiento: como p1  61.0% | como p2  48.0% | total  56.1% | 66 partidas (0 empates) | perdida_modelo 4.1921 | acierto_recompensa -0.0001 | recompensa_imaginada_max 0.0011 | entropia 2.1897 | retorno 0.0145 | 0.12M pasos | 5.6 min
+               liga: 12 fotos, rival actual 4x / antiguo 6x
+   [eval it  125] vs aleatorio                | como p1  52.0% | como p2  50.9% | total  51.4% | 107 partidas (0 empates)
+   [eval it  125] vs PPOambosLadosVSRandom    | como p1  13.4% | como p2  13.0% | total  13.2% | 394 partidas (0 empates)
+Iteración  130 | vs rival de entrenamiento: como p1  54.5% | como p2  47.6% | total  51.9% | 54 partidas (0 empates) | perdida_modelo 3.9980 | acierto_recompensa 0.0003 | recompensa_imaginada_max 0.0005 | entropia 2.1900 | retorno 0.0094 | 0.13M pasos | 6.1 min
+               liga: 13 fotos, rival actual 5x / antiguo 5x
+Iteración  140 | vs rival de entrenamiento: como p1  56.1% | como p2  58.1% | total  56.9% | 72 partidas (0 empates) | perdida_modelo 3.8576 | acierto_recompensa 0.0081 | recompensa_imaginada_max 0.0145 | entropia 2.1846 | retorno 0.0152 | 0.14M pasos | 6.6 min
+               liga: 14 fotos, rival actual 4x / antiguo 6x
+Iteración  150 | vs rival de entrenamiento: como p1  56.8% | como p2  48.3% | total  53.0% | 66 partidas (0 empates) | perdida_modelo 3.9042 | acierto_recompensa 0.0390 | recompensa_imaginada_max 0.1082 | entropia 2.1003 | retorno 0.0022 | 0.15M pasos | 7.0 min
+               liga: 15 fotos, rival actual 4x / antiguo 6x
+   [eval it  150] vs aleatorio                | como p1  41.7% | como p2  27.7% | total  33.7% | 83 partidas (0 empates)
+   [eval it  150] vs PPOambosLadosVSRandom    | como p1  14.6% | como p2  15.8% | total  15.3% | 367 partidas (0 empates)
+Iteración  160 | vs rival de entrenamiento: como p1  69.6% | como p2  43.8% | total  59.0% | 39 partidas (0 empates) | perdida_modelo 3.6939 | acierto_recompensa 0.1322 | recompensa_imaginada_max 0.2299 | entropia 1.8863 | retorno 0.0097 | 0.16M pasos | 7.5 min
+               liga: 16 fotos, rival actual 3x / antiguo 7x
+Iteración  170 | vs rival de entrenamiento: como p1  60.0% | como p2 100.0% | total  69.2% | 13 partidas (0 empates) | perdida_modelo 3.6779 | acierto_recompensa 0.1356 | recompensa_imaginada_max 0.3658 | entropia 1.8640 | retorno 0.0131 | 0.17M pasos | 8.0 min
+               liga: 17 fotos, rival actual 3x / antiguo 7x
+   [eval it  175] vs aleatorio                | como p1  63.2% | como p2  73.9% | total  69.0% | 42 partidas (0 empates)
+   [eval it  175] vs PPOambosLadosVSRandom    | como p1   9.8% | como p2  15.1% | total  12.5% | 329 partidas (0 empates)
+Iteración  180 | vs rival de entrenamiento: como p1  58.3% | como p2  28.6% | total  47.4% | 19 partidas (0 empates) | perdida_modelo 3.6988 | acierto_recompensa 0.2250 | recompensa_imaginada_max 0.4839 | entropia 1.8204 | retorno 0.0238 | 0.18M pasos | 8.5 min
+               liga: 18 fotos, rival actual 3x / antiguo 7x
+Iteración  190 | vs rival de entrenamiento: como p1  57.1% | como p2  16.7% | total  38.5% | 13 partidas (0 empates) | perdida_modelo 3.6042 | acierto_recompensa 0.3532 | recompensa_imaginada_max 0.5841 | entropia 1.8537 | retorno 0.0245 | 0.19M pasos | 8.9 min
+               liga: 19 fotos, rival actual 7x / antiguo 3x
+Iteración  200 | vs rival de entrenamiento: como p1  50.0% | como p2  25.0% | total  37.5% | 8 partidas (0 empates) | perdida_modelo 3.7641 | acierto_recompensa 0.4031 | recompensa_imaginada_max 0.6536 | entropia 1.7799 | retorno 0.0269 | 0.20M pasos | 9.4 min
+               liga: 20 fotos, rival actual 6x / antiguo 4x
+   [eval it  200] vs aleatorio                | como p1  54.5% | como p2  67.6% | total  60.5% | 81 partidas (0 empates)
+   [eval it  200] vs PPOambosLadosVSRandom    | como p1  14.8% | como p2   5.8% | total  10.1% | 367 partidas (0 empates)
+Iteración  210 | vs rival de entrenamiento: como p1  33.3% | como p2  50.0% | total  43.8% | 16 partidas (0 empates) | perdida_modelo 3.3659 | acierto_recompensa 0.4022 | recompensa_imaginada_max 0.7063 | entropia 1.7330 | retorno 0.0332 | 0.22M pasos | 9.9 min
+               liga: 21 fotos, rival actual 6x / antiguo 4x
+Iteración  220 | vs rival de entrenamiento: como p1  55.6% | como p2  54.5% | total  55.0% | 20 partidas (0 empates) | perdida_modelo 3.5951 | acierto_recompensa 0.4481 | recompensa_imaginada_max 0.7523 | entropia 1.6947 | retorno 0.0273 | 0.23M pasos | 10.4 min
+               liga: 22 fotos, rival actual 2x / antiguo 8x
+   [eval it  225] vs aleatorio                | como p1  52.3% | como p2  56.0% | total  54.3% | 94 partidas (0 empates)
+   [eval it  225] vs PPOambosLadosVSRandom    | como p1  10.7% | como p2   9.9% | total  10.3% | 399 partidas (0 empates)
+Iteración  230 | vs rival de entrenamiento: como p1  20.0% | como p2  50.0% | total  41.2% | 17 partidas (0 empates) | perdida_modelo 3.3932 | acierto_recompensa 0.5596 | recompensa_imaginada_max 0.7848 | entropia 1.6824 | retorno 0.0242 | 0.24M pasos | 10.9 min
+               liga: 23 fotos, rival actual 5x / antiguo 5x
+Iteración  240 | vs rival de entrenamiento: como p1  60.0% | como p2  41.2% | total  48.1% | 27 partidas (0 empates) | perdida_modelo 3.3258 | acierto_recompensa 0.5854 | recompensa_imaginada_max 0.8083 | entropia 1.7654 | retorno 0.0228 | 0.25M pasos | 11.3 min
+               liga: 24 fotos, rival actual 4x / antiguo 6x
+Iteración  250 | vs rival de entrenamiento: como p1  57.9% | como p2  76.9% | total  65.6% | 32 partidas (0 empates) | perdida_modelo 3.4033 | acierto_recompensa 0.6417 | recompensa_imaginada_max 0.8341 | entropia 1.8318 | retorno 0.0104 | 0.26M pasos | 11.8 min
+               liga: 25 fotos, rival actual 6x / antiguo 4x
+   [eval it  250] vs aleatorio                | como p1  76.5% | como p2  47.6% | total  60.5% | 76 partidas (0 empates)
+   [eval it  250] vs PPOambosLadosVSRandom    | como p1  12.6% | como p2  11.4% | total  11.9% | 428 partidas (0 empates)
+Iteración  260 | vs rival de entrenamiento: como p1  44.0% | como p2  58.8% | total  50.0% | 42 partidas (0 empates) | perdida_modelo 3.4275 | acierto_recompensa 0.6553 | recompensa_imaginada_max 0.8515 | entropia 1.7477 | retorno 0.0287 | 0.27M pasos | 12.3 min
+               liga: 26 fotos, rival actual 5x / antiguo 5x
+Iteración  270 | vs rival de entrenamiento: como p1  38.5% | como p2  59.1% | total  51.4% | 35 partidas (0 empates) | perdida_modelo 3.1719 | acierto_recompensa 0.5117 | recompensa_imaginada_max 0.8663 | entropia 1.8155 | retorno 0.0262 | 0.28M pasos | 12.7 min
+               liga: 27 fotos, rival actual 4x / antiguo 6x
+   [eval it  275] vs aleatorio                | como p1  70.0% | como p2  63.6% | total  66.9% | 136 partidas (0 empates)
+   [eval it  275] vs PPOambosLadosVSRandom    | como p1  16.4% | como p2   9.9% | total  13.1% | 442 partidas (0 empates)
+Iteración  280 | vs rival de entrenamiento: como p1  52.2% | como p2  65.5% | total  59.6% | 52 partidas (0 empates) | perdida_modelo 3.2293 | acierto_recompensa 0.6583 | recompensa_imaginada_max 0.8811 | entropia 1.8107 | retorno 0.0374 | 0.29M pasos | 13.3 min
+               liga: 28 fotos, rival actual 2x / antiguo 8x
+Iteración  290 | vs rival de entrenamiento: como p1  58.1% | como p2  36.1% | total  46.3% | 67 partidas (0 empates) | perdida_modelo 3.2080 | acierto_recompensa 0.5931 | recompensa_imaginada_max 0.8931 | entropia 1.6163 | retorno 0.0447 | 0.30M pasos | 13.7 min
+               liga: 29 fotos, rival actual 1x / antiguo 9x
+Iteración  300 | vs rival de entrenamiento: como p1  63.0% | como p2  57.7% | total  60.3% | 151 partidas (0 empates) | perdida_modelo 3.1589 | acierto_recompensa 0.6323 | recompensa_imaginada_max 0.9013 | entropia 1.4520 | retorno 0.0089 | 0.31M pasos | 14.2 min
+               liga: 30 fotos, rival actual 6x / antiguo 4x
+   [eval it  300] vs aleatorio                | como p1  63.1% | como p2  67.0% | total  65.0% | 220 partidas (0 empates)
+   [eval it  300] vs PPOambosLadosVSRandom    | como p1  15.7% | como p2  12.7% | total  14.1% | 475 partidas (0 empates)
+Iteración  310 | vs rival de entrenamiento: como p1  56.7% | como p2  52.6% | total  54.7% | 192 partidas (0 empates) | perdida_modelo 2.9888 | acierto_recompensa 0.6627 | recompensa_imaginada_max 0.9079 | entropia 1.5724 | retorno 0.0131 | 0.32M pasos | 14.9 min
+               liga: 31 fotos, rival actual 4x / antiguo 6x
+Iteración  320 | vs rival de entrenamiento: como p1  49.4% | como p2  51.8% | total  50.6% | 166 partidas (0 empates) | perdida_modelo 3.0121 | acierto_recompensa 0.6874 | recompensa_imaginada_max 0.9159 | entropia 1.2057 | retorno 0.0527 | 0.33M pasos | 15.3 min
+               liga: 32 fotos, rival actual 3x / antiguo 7x
+   [eval it  325] vs aleatorio                | como p1  69.8% | como p2  63.7% | total  67.0% | 218 partidas (0 empates)
+   [eval it  325] vs PPOambosLadosVSRandom    | como p1  14.3% | como p2  20.5% | total  17.4% | 470 partidas (0 empates)
+Iteración  330 | vs rival de entrenamiento: como p1  61.7% | como p2  49.5% | total  55.1% | 176 partidas (0 empates) | perdida_modelo 3.0201 | acierto_recompensa 0.6688 | recompensa_imaginada_max 0.9231 | entropia 1.0263 | retorno 0.0178 | 0.34M pasos | 15.9 min
+               liga: 33 fotos, rival actual 3x / antiguo 7x
+Iteración  340 | vs rival de entrenamiento: como p1  60.2% | como p2  44.8% | total  52.6% | 175 partidas (0 empates) | perdida_modelo 3.0965 | acierto_recompensa 0.6570 | recompensa_imaginada_max 0.9290 | entropia 1.0083 | retorno 0.0533 | 0.35M pasos | 16.3 min
+               liga: 34 fotos, rival actual 3x / antiguo 7x
+Iteración  350 | vs rival de entrenamiento: como p1  50.4% | como p2  52.5% | total  51.4% | 212 partidas (0 empates) | perdida_modelo 2.9547 | acierto_recompensa 0.7599 | recompensa_imaginada_max 0.9362 | entropia 0.7713 | retorno 0.0724 | 0.36M pasos | 16.7 min
+               liga: 35 fotos, rival actual 5x / antiguo 5x
+   [eval it  350] vs aleatorio                | como p1  63.8% | como p2  65.4% | total  64.6% | 254 partidas (0 empates)
+   [eval it  350] vs PPOambosLadosVSRandom    | como p1  22.9% | como p2  18.6% | total  20.7% | 455 partidas (0 empates)
+Iteración  360 | vs rival de entrenamiento: como p1  63.2% | como p2  60.7% | total  62.0% | 171 partidas (0 empates) | perdida_modelo 2.7849 | acierto_recompensa 0.7250 | recompensa_imaginada_max 0.9409 | entropia 0.9250 | retorno 0.0744 | 0.37M pasos | 17.3 min
+               liga: 36 fotos, rival actual 1x / antiguo 9x
+Iteración  370 | vs rival de entrenamiento: como p1  55.6% | como p2  57.7% | total  56.7% | 254 partidas (0 empates) | perdida_modelo 2.8456 | acierto_recompensa 0.7642 | recompensa_imaginada_max 0.9481 | entropia 1.0146 | retorno 0.0774 | 0.38M pasos | 17.7 min
+               liga: 37 fotos, rival actual 9x / antiguo 1x
+   [eval it  375] vs aleatorio                | como p1  71.1% | como p2  75.7% | total  73.4% | 271 partidas (0 empates)
+   [eval it  375] vs PPOambosLadosVSRandom    | como p1  19.6% | como p2  16.9% | total  18.2% | 500 partidas (0 empates)
+Iteración  380 | vs rival de entrenamiento: como p1  45.9% | como p2  52.5% | total  49.0% | 208 partidas (0 empates) | perdida_modelo 2.9256 | acierto_recompensa 0.8668 | recompensa_imaginada_max 0.9500 | entropia 1.0645 | retorno 0.1031 | 0.39M pasos | 18.2 min
+               liga: 38 fotos, rival actual 4x / antiguo 6x
+Iteración  390 | vs rival de entrenamiento: como p1  60.0% | como p2  58.6% | total  59.3% | 253 partidas (0 empates) | perdida_modelo 2.7176 | acierto_recompensa 0.8334 | recompensa_imaginada_max 0.9557 | entropia 1.2148 | retorno 0.1038 | 0.40M pasos | 18.7 min
+               liga: 39 fotos, rival actual 5x / antiguo 5x
+Iteración  400 | vs rival de entrenamiento: como p1  64.1% | como p2  52.0% | total  58.3% | 254 partidas (0 empates) | perdida_modelo 2.7978 | acierto_recompensa 0.7824 | recompensa_imaginada_max 0.9585 | entropia 1.0973 | retorno 0.1070 | 0.41M pasos | 19.1 min
+               liga: 40 fotos, rival actual 2x / antiguo 8x
+   [eval it  400] vs aleatorio                | como p1  70.4% | como p2  73.2% | total  71.8% | 319 partidas (0 empates)
+   [eval it  400] vs PPOambosLadosVSRandom    | como p1  31.0% | como p2  30.8% | total  30.9% | 544 partidas (0 empates)
+Iteración  410 | vs rival de entrenamiento: como p1  50.0% | como p2  62.4% | total  56.3% | 309 partidas (0 empates) | perdida_modelo 2.6911 | acierto_recompensa 0.8347 | recompensa_imaginada_max 0.9632 | entropia 1.0419 | retorno 0.1078 | 0.42M pasos | 19.7 min
+               liga: 41 fotos, rival actual 7x / antiguo 3x
+Iteración  420 | vs rival de entrenamiento: como p1  57.1% | como p2  57.1% | total  57.1% | 338 partidas (0 empates) | perdida_modelo 2.6552 | acierto_recompensa 0.8407 | recompensa_imaginada_max 0.9655 | entropia 0.7186 | retorno 0.2370 | 0.43M pasos | 20.1 min
+               liga: 42 fotos, rival actual 6x / antiguo 4x
+   [eval it  425] vs aleatorio                | como p1  65.9% | como p2  63.0% | total  64.5% | 428 partidas (0 empates)
+   [eval it  425] vs PPOambosLadosVSRandom    | como p1  55.7% | como p2  58.4% | total  57.1% | 594 partidas (0 empates)
+Iteración  430 | vs rival de entrenamiento: como p1  49.4% | como p2  49.7% | total  49.6% | 351 partidas (0 empates) | perdida_modelo 2.7275 | acierto_recompensa 0.8778 | recompensa_imaginada_max 0.9706 | entropia 0.5728 | retorno 0.2997 | 0.44M pasos | 20.6 min
+               liga: 43 fotos, rival actual 5x / antiguo 5x
+Iteración  440 | vs rival de entrenamiento: como p1  56.6% | como p2  55.6% | total  56.1% | 383 partidas (0 empates) | perdida_modelo 2.6018 | acierto_recompensa 0.9139 | recompensa_imaginada_max 0.9728 | entropia 0.4555 | retorno 0.3513 | 0.45M pasos | 21.1 min
+               liga: 44 fotos, rival actual 6x / antiguo 4x
+Iteración  450 | vs rival de entrenamiento: como p1  56.4% | como p2  51.2% | total  53.8% | 420 partidas (0 empates) | perdida_modelo 2.6540 | acierto_recompensa 0.9323 | recompensa_imaginada_max 0.9750 | entropia 0.4211 | retorno 0.3492 | 0.46M pasos | 21.5 min
+               liga: 45 fotos, rival actual 6x / antiguo 4x
+   [eval it  450] vs aleatorio                | como p1  63.8% | como p2  67.3% | total  65.7% | 492 partidas (0 empates)
+   [eval it  450] vs PPOambosLadosVSRandom    | como p1  60.5% | como p2  58.8% | total  59.6% | 674 partidas (0 empates)
+Iteración  460 | vs rival de entrenamiento: como p1  52.2% | como p2  57.3% | total  54.7% | 422 partidas (0 empates) | perdida_modelo 2.7357 | acierto_recompensa 0.9041 | recompensa_imaginada_max 0.9775 | entropia 0.4047 | retorno 0.4057 | 0.47M pasos | 22.0 min
+               liga: 46 fotos, rival actual 6x / antiguo 4x
+Iteración  470 | vs rival de entrenamiento: como p1  54.6% | como p2  55.7% | total  55.1% | 477 partidas (0 empates) | perdida_modelo 2.6571 | acierto_recompensa 0.8632 | recompensa_imaginada_max 0.9798 | entropia 0.4962 | retorno 0.5148 | 0.48M pasos | 22.5 min
+               liga: 47 fotos, rival actual 7x / antiguo 3x
+   [eval it  475] vs aleatorio                | como p1  67.0% | como p2  70.6% | total  68.8% | 539 partidas (0 empates)
+   [eval it  475] vs PPOambosLadosVSRandom    | como p1  61.8% | como p2  65.8% | total  63.8% | 760 partidas (0 empates)
+Iteración  480 | vs rival de entrenamiento: como p1  57.4% | como p2  55.8% | total  56.6% | 491 partidas (0 empates) | perdida_modelo 2.4599 | acierto_recompensa 0.8822 | recompensa_imaginada_max 0.9813 | entropia 0.3763 | retorno 0.6287 | 0.49M pasos | 23.0 min
+               liga: 48 fotos, rival actual 7x / antiguo 3x
+Iteración  490 | vs rival de entrenamiento: como p1  57.2% | como p2  55.7% | total  56.4% | 482 partidas (0 empates) | perdida_modelo 2.6117 | acierto_recompensa 0.8551 | recompensa_imaginada_max 0.9823 | entropia 0.3687 | retorno 0.6271 | 0.50M pasos | 23.4 min
+               liga: 49 fotos, rival actual 4x / antiguo 6x
+Iteración  500 | vs rival de entrenamiento: como p1  64.4% | como p2  65.1% | total  64.8% | 477 partidas (0 empates) | perdida_modelo 2.5486 | acierto_recompensa 0.8762 | recompensa_imaginada_max 0.9833 | entropia 0.3570 | retorno 0.5901 | 0.51M pasos | 23.9 min
+               liga: 50 fotos, rival actual 5x / antiguo 5x
+   [eval it  500] vs aleatorio                | como p1  77.0% | como p2  73.3% | total  75.1% | 575 partidas (0 empates)
+   [eval it  500] vs PPOambosLadosVSRandom    | como p1  66.3% | como p2  65.3% | total  65.8% | 778 partidas (0 empates)
+Iteración  510 | vs rival de entrenamiento: como p1  60.7% | como p2  64.4% | total  62.6% | 446 partidas (0 empates) | perdida_modelo 2.5742 | acierto_recompensa 0.9264 | recompensa_imaginada_max 0.9850 | entropia 0.3075 | retorno 0.6470 | 0.52M pasos | 24.5 min
+               liga: 51 fotos, rival actual 4x / antiguo 6x
+Iteración  520 | vs rival de entrenamiento: como p1  66.8% | como p2  62.4% | total  64.6% | 467 partidas (1 empates) | perdida_modelo 2.5374 | acierto_recompensa 0.8912 | recompensa_imaginada_max 0.9867 | entropia 0.2749 | retorno 0.6894 | 0.53M pasos | 24.9 min
+               liga: 52 fotos, rival actual 3x / antiguo 7x
+   [eval it  525] vs aleatorio                | como p1  73.8% | como p2  74.3% | total  74.0% | 585 partidas (0 empates)
+   [eval it  525] vs PPOambosLadosVSRandom    | como p1  67.4% | como p2  65.8% | total  66.6% | 763 partidas (0 empates)
+Iteración  530 | vs rival de entrenamiento: como p1  63.2% | como p2  67.8% | total  65.5% | 519 partidas (0 empates) | perdida_modelo 2.4246 | acierto_recompensa 0.8630 | recompensa_imaginada_max 0.9883 | entropia 0.2705 | retorno 0.6814 | 0.54M pasos | 25.4 min
+               liga: 53 fotos, rival actual 7x / antiguo 3x
+Iteración  540 | vs rival de entrenamiento: como p1  66.7% | como p2  58.8% | total  62.9% | 498 partidas (0 empates) | perdida_modelo 2.4264 | acierto_recompensa 0.9305 | recompensa_imaginada_max 0.9888 | entropia 0.2905 | retorno 0.6827 | 0.55M pasos | 25.9 min
+               liga: 54 fotos, rival actual 6x / antiguo 4x
+Iteración  550 | vs rival de entrenamiento: como p1  67.6% | como p2  64.8% | total  66.2% | 420 partidas (0 empates) | perdida_modelo 2.4299 | acierto_recompensa 0.8941 | recompensa_imaginada_max 0.9893 | entropia 0.2966 | retorno 0.6871 | 0.56M pasos | 26.3 min
+               liga: 55 fotos, rival actual 4x / antiguo 6x
+   [eval it  550] vs aleatorio                | como p1  74.9% | como p2  75.3% | total  75.1% | 578 partidas (0 empates)
+   [eval it  550] vs PPOambosLadosVSRandom    | como p1  64.5% | como p2  69.4% | total  66.9% | 777 partidas (0 empates)
+Iteración  560 | vs rival de entrenamiento: como p1  61.8% | como p2  63.3% | total  62.6% | 473 partidas (0 empates) | perdida_modelo 2.4513 | acierto_recompensa 0.9243 | recompensa_imaginada_max 0.9906 | entropia 0.3453 | retorno 0.6026 | 0.57M pasos | 26.9 min
+               liga: 56 fotos, rival actual 8x / antiguo 2x
+Iteración  570 | vs rival de entrenamiento: como p1  53.1% | como p2  61.2% | total  57.0% | 470 partidas (0 empates) | perdida_modelo 2.4562 | acierto_recompensa 0.9316 | recompensa_imaginada_max 0.9909 | entropia 0.3390 | retorno 0.5924 | 0.58M pasos | 27.3 min
+               liga: 57 fotos, rival actual 5x / antiguo 5x
+   [eval it  575] vs aleatorio                | como p1  78.1% | como p2  72.7% | total  75.4% | 578 partidas (0 empates)
+   [eval it  575] vs PPOambosLadosVSRandom    | como p1  63.0% | como p2  71.9% | total  67.4% | 777 partidas (0 empates)
+Iteración  580 | vs rival de entrenamiento: como p1  67.7% | como p2  60.8% | total  64.2% | 472 partidas (0 empates) | perdida_modelo 2.1694 | acierto_recompensa 0.9212 | recompensa_imaginada_max 0.9916 | entropia 0.2824 | retorno 0.7061 | 0.59M pasos | 27.8 min
+               liga: 58 fotos, rival actual 5x / antiguo 5x
+Iteración  590 | vs rival de entrenamiento: como p1  69.1% | como p2  69.7% | total  69.4% | 451 partidas (0 empates) | perdida_modelo 2.1903 | acierto_recompensa 0.9046 | recompensa_imaginada_max 0.9910 | entropia 0.3099 | retorno 0.6676 | 0.60M pasos | 28.3 min
+               liga: 59 fotos, rival actual 6x / antiguo 4x
+Iteración  600 | vs rival de entrenamiento: como p1  70.4% | como p2  57.2% | total  63.9% | 490 partidas (0 empates) | perdida_modelo 2.1648 | acierto_recompensa 0.9142 | recompensa_imaginada_max 0.9918 | entropia 0.3179 | retorno 0.6811 | 0.61M pasos | 28.7 min
+               liga: 60 fotos, rival actual 6x / antiguo 4x
+   [eval it  600] vs aleatorio                | como p1  80.3% | como p2  77.9% | total  79.1% | 604 partidas (0 empates)
+   [eval it  600] vs PPOambosLadosVSRandom    | como p1  71.2% | como p2  68.7% | total  69.9% | 772 partidas (0 empates)
+Iteración  610 | vs rival de entrenamiento: como p1  64.9% | como p2  63.8% | total  64.3% | 454 partidas (0 empates) | perdida_modelo 2.1064 | acierto_recompensa 0.9400 | recompensa_imaginada_max 0.9917 | entropia 0.2901 | retorno 0.7039 | 0.62M pasos | 29.3 min
+               liga: 61 fotos, rival actual 5x / antiguo 5x
+Iteración  620 | vs rival de entrenamiento: como p1  60.3% | como p2  64.6% | total  62.5% | 461 partidas (0 empates) | perdida_modelo 2.1110 | acierto_recompensa 0.9494 | recompensa_imaginada_max 0.9924 | entropia 0.2843 | retorno 0.7185 | 0.63M pasos | 29.7 min
+               liga: 62 fotos, rival actual 6x / antiguo 4x
+   [eval it  625] vs aleatorio                | como p1  79.4% | como p2  81.9% | total  80.7% | 571 partidas (0 empates)
+   [eval it  625] vs PPOambosLadosVSRandom    | como p1  70.6% | como p2  71.4% | total  71.0% | 783 partidas (0 empates)
+Iteración  630 | vs rival de entrenamiento: como p1  66.0% | como p2  66.8% | total  66.4% | 464 partidas (0 empates) | perdida_modelo 2.1388 | acierto_recompensa 0.9209 | recompensa_imaginada_max 0.9924 | entropia 0.2963 | retorno 0.6888 | 0.65M pasos | 30.3 min
+               liga: 63 fotos, rival actual 3x / antiguo 7x
+Iteración  640 | vs rival de entrenamiento: como p1  71.7% | como p2  70.0% | total  70.9% | 477 partidas (0 empates) | perdida_modelo 2.1268 | acierto_recompensa 0.9467 | recompensa_imaginada_max 0.9935 | entropia 0.2921 | retorno 0.6857 | 0.66M pasos | 30.7 min
+               liga: 64 fotos, rival actual 1x / antiguo 9x
+Iteración  650 | vs rival de entrenamiento: como p1  71.5% | como p2  66.8% | total  69.2% | 467 partidas (0 empates) | perdida_modelo 2.0372 | acierto_recompensa 0.9637 | recompensa_imaginada_max 0.9925 | entropia 0.2685 | retorno 0.7261 | 0.67M pasos | 31.1 min
+               liga: 65 fotos, rival actual 5x / antiguo 5x
+   [eval it  650] vs aleatorio                | como p1  81.8% | como p2  81.3% | total  81.6% | 591 partidas (0 empates)
+   [eval it  650] vs PPOambosLadosVSRandom    | como p1  71.4% | como p2  69.5% | total  70.4% | 798 partidas (0 empates)
+Iteración  660 | vs rival de entrenamiento: como p1  63.9% | como p2  66.5% | total  65.3% | 475 partidas (0 empates) | perdida_modelo 1.8582 | acierto_recompensa 0.9417 | recompensa_imaginada_max 0.9934 | entropia 0.2613 | retorno 0.6730 | 0.68M pasos | 31.7 min
+               liga: 66 fotos, rival actual 6x / antiguo 4x
+Iteración  670 | vs rival de entrenamiento: como p1  68.3% | como p2  70.6% | total  69.5% | 478 partidas (0 empates) | perdida_modelo 1.9669 | acierto_recompensa 0.9286 | recompensa_imaginada_max 0.9944 | entropia 0.2466 | retorno 0.7181 | 0.69M pasos | 32.1 min
+               liga: 67 fotos, rival actual 5x / antiguo 5x
+   [eval it  675] vs aleatorio                | como p1  80.4% | como p2  82.2% | total  81.3% | 583 partidas (0 empates)
+   [eval it  675] vs PPOambosLadosVSRandom    | como p1  74.3% | como p2  72.3% | total  73.3% | 783 partidas (0 empates)
+Iteración  680 | vs rival de entrenamiento: como p1  71.6% | como p2  70.0% | total  70.8% | 452 partidas (0 empates) | perdida_modelo 1.9244 | acierto_recompensa 0.9269 | recompensa_imaginada_max 0.9942 | entropia 0.2306 | retorno 0.6956 | 0.70M pasos | 32.7 min
+               liga: 68 fotos, rival actual 6x / antiguo 4x
+Iteración  690 | vs rival de entrenamiento: como p1  66.4% | como p2  68.1% | total  67.2% | 442 partidas (0 empates) | perdida_modelo 1.8380 | acierto_recompensa 0.9482 | recompensa_imaginada_max 0.9939 | entropia 0.2266 | retorno 0.7308 | 0.71M pasos | 33.1 min
+               liga: 69 fotos, rival actual 6x / antiguo 4x
+Iteración  700 | vs rival de entrenamiento: como p1  60.2% | como p2  64.1% | total  62.1% | 430 partidas (0 empates) | perdida_modelo 1.9141 | acierto_recompensa 0.9114 | recompensa_imaginada_max 0.9933 | entropia 0.2253 | retorno 0.6642 | 0.72M pasos | 33.6 min
+               liga: 70 fotos, rival actual 8x / antiguo 2x
+   [eval it  700] vs aleatorio                | como p1  83.7% | como p2  79.4% | total  81.5% | 584 partidas (0 empates)
+   [eval it  700] vs PPOambosLadosVSRandom    | como p1  70.2% | como p2  73.7% | total  71.9% | 787 partidas (0 empates)
+Iteración  710 | vs rival de entrenamiento: como p1  68.9% | como p2  61.9% | total  65.3% | 421 partidas (0 empates) | perdida_modelo 1.8923 | acierto_recompensa 0.8776 | recompensa_imaginada_max 0.9926 | entropia 0.2149 | retorno 0.6915 | 0.73M pasos | 34.1 min
+               liga: 71 fotos, rival actual 5x / antiguo 5x
+Iteración  720 | vs rival de entrenamiento: como p1  68.0% | como p2  69.4% | total  68.7% | 466 partidas (0 empates) | perdida_modelo 1.7657 | acierto_recompensa 0.9584 | recompensa_imaginada_max 0.9934 | entropia 0.1931 | retorno 0.7570 | 0.74M pasos | 34.5 min
+               liga: 72 fotos, rival actual 6x / antiguo 4x
+   [eval it  725] vs aleatorio                | como p1  82.1% | como p2  80.2% | total  81.2% | 563 partidas (0 empates)
+   [eval it  725] vs PPOambosLadosVSRandom    | como p1  72.1% | como p2  69.6% | total  70.9% | 783 partidas (0 empates)
+Iteración  730 | vs rival de entrenamiento: como p1  67.6% | como p2  66.7% | total  67.1% | 420 partidas (0 empates) | perdida_modelo 1.8020 | acierto_recompensa 0.9277 | recompensa_imaginada_max 0.9920 | entropia 0.1868 | retorno 0.7411 | 0.75M pasos | 35.1 min
+               liga: 73 fotos, rival actual 6x / antiguo 4x
+Iteración  740 | vs rival de entrenamiento: como p1  77.1% | como p2  68.2% | total  72.5% | 451 partidas (0 empates) | perdida_modelo 1.7277 | acierto_recompensa 0.9535 | recompensa_imaginada_max 0.9933 | entropia 0.1906 | retorno 0.7534 | 0.76M pasos | 35.6 min
+               liga: 74 fotos, rival actual 2x / antiguo 8x
+Iteración  750 | vs rival de entrenamiento: como p1  71.8% | como p2  68.0% | total  70.0% | 416 partidas (0 empates) | perdida_modelo 1.7615 | acierto_recompensa 0.8724 | recompensa_imaginada_max 0.9935 | entropia 0.1810 | retorno 0.7519 | 0.77M pasos | 36.1 min
+               liga: 75 fotos, rival actual 5x / antiguo 5x
+   [eval it  750] vs aleatorio                | como p1  80.8% | como p2  80.3% | total  80.5% | 586 partidas (0 empates)
+   [eval it  750] vs PPOambosLadosVSRandom    | como p1  71.4% | como p2  70.4% | total  70.9% | 793 partidas (0 empates)
+Iteración  760 | vs rival de entrenamiento: como p1  70.0% | como p2  76.6% | total  73.3% | 427 partidas (0 empates) | perdida_modelo 1.7749 | acierto_recompensa 0.9423 | recompensa_imaginada_max 0.9924 | entropia 0.2125 | retorno 0.6477 | 0.78M pasos | 36.6 min
+               liga: 76 fotos, rival actual 3x / antiguo 7x
+Iteración  770 | vs rival de entrenamiento: como p1  69.8% | como p2  67.1% | total  68.4% | 408 partidas (0 empates) | perdida_modelo 1.6779 | acierto_recompensa 0.9518 | recompensa_imaginada_max 0.9935 | entropia 0.1656 | retorno 0.7215 | 0.79M pasos | 37.1 min
+               liga: 77 fotos, rival actual 8x / antiguo 2x
+   [eval it  775] vs aleatorio                | como p1  80.1% | como p2  81.5% | total  80.8% | 584 partidas (0 empates)
+   [eval it  775] vs PPOambosLadosVSRandom    | como p1  72.9% | como p2  75.2% | total  74.0% | 793 partidas (0 empates)
+Iteración  780 | vs rival de entrenamiento: como p1  64.0% | como p2  68.0% | total  66.0% | 391 partidas (0 empates) | perdida_modelo 1.6721 | acierto_recompensa 0.9185 | recompensa_imaginada_max 0.9929 | entropia 0.1695 | retorno 0.7288 | 0.80M pasos | 37.6 min
+               liga: 78 fotos, rival actual 5x / antiguo 5x
+Iteración  790 | vs rival de entrenamiento: como p1  68.1% | como p2  65.7% | total  66.9% | 408 partidas (0 empates) | perdida_modelo 1.6982 | acierto_recompensa 0.8936 | recompensa_imaginada_max 0.9930 | entropia 0.1644 | retorno 0.7102 | 0.81M pasos | 38.1 min
+               liga: 79 fotos, rival actual 6x / antiguo 4x
+Iteración  800 | vs rival de entrenamiento: como p1  65.6% | como p2  64.6% | total  65.1% | 370 partidas (0 empates) | perdida_modelo 1.6477 | acierto_recompensa 0.9300 | recompensa_imaginada_max 0.9934 | entropia 0.1625 | retorno 0.7441 | 0.82M pasos | 38.5 min
+               liga: 80 fotos, rival actual 5x / antiguo 5x
+   [eval it  800] vs aleatorio                | como p1  81.6% | como p2  79.0% | total  80.3% | 624 partidas (0 empates)
+   [eval it  800] vs PPOambosLadosVSRandom    | como p1  69.6% | como p2  74.5% | total  72.0% | 786 partidas (0 empates)
+Iteración  810 | vs rival de entrenamiento: como p1  74.8% | como p2  76.7% | total  75.8% | 417 partidas (0 empates) | perdida_modelo 1.7053 | acierto_recompensa 0.9642 | recompensa_imaginada_max 0.9935 | entropia 0.1667 | retorno 0.7344 | 0.83M pasos | 39.1 min
+               liga: 81 fotos, rival actual 5x / antiguo 5x
+Iteración  820 | vs rival de entrenamiento: como p1  62.2% | como p2  63.7% | total  63.0% | 354 partidas (0 empates) | perdida_modelo 1.6928 | acierto_recompensa 0.9240 | recompensa_imaginada_max 0.9941 | entropia 0.1618 | retorno 0.7319 | 0.84M pasos | 39.5 min
+               liga: 82 fotos, rival actual 7x / antiguo 3x
+   [eval it  825] vs aleatorio                | como p1  79.0% | como p2  77.2% | total  78.1% | 607 partidas (0 empates)
+   [eval it  825] vs PPOambosLadosVSRandom    | como p1  72.0% | como p2  72.1% | total  72.1% | 784 partidas (0 empates)
+Iteración  830 | vs rival de entrenamiento: como p1  65.5% | como p2  72.5% | total  69.2% | 370 partidas (0 empates) | perdida_modelo 1.6505 | acierto_recompensa 0.9162 | recompensa_imaginada_max 0.9938 | entropia 0.1465 | retorno 0.7584 | 0.85M pasos | 40.0 min
+               liga: 83 fotos, rival actual 6x / antiguo 4x
+Iteración  840 | vs rival de entrenamiento: como p1  81.9% | como p2  78.8% | total  80.3% | 412 partidas (0 empates) | perdida_modelo 1.5441 | acierto_recompensa 0.9437 | recompensa_imaginada_max 0.9941 | entropia 0.1459 | retorno 0.7405 | 0.86M pasos | 40.5 min
+               liga: 84 fotos, rival actual 2x / antiguo 8x
+Iteración  850 | vs rival de entrenamiento: como p1  70.3% | como p2  77.7% | total  74.0% | 442 partidas (0 empates) | perdida_modelo 1.5912 | acierto_recompensa 0.9321 | recompensa_imaginada_max 0.9941 | entropia 0.1517 | retorno 0.7272 | 0.87M pasos | 41.0 min
+               liga: 85 fotos, rival actual 4x / antiguo 6x
+   [eval it  850] vs aleatorio                | como p1  74.8% | como p2  79.3% | total  77.2% | 565 partidas (0 empates)
+   [eval it  850] vs PPOambosLadosVSRandom    | como p1  68.6% | como p2  66.8% | total  67.7% | 815 partidas (0 empates)
+Iteración  860 | vs rival de entrenamiento: como p1  68.7% | como p2  67.2% | total  67.9% | 402 partidas (0 empates) | perdida_modelo 1.6102 | acierto_recompensa 0.9321 | recompensa_imaginada_max 0.9930 | entropia 0.1700 | retorno 0.6465 | 0.88M pasos | 41.7 min
+               liga: 86 fotos, rival actual 5x / antiguo 5x
+Iteración  870 | vs rival de entrenamiento: como p1  67.9% | como p2  57.7% | total  62.8% | 390 partidas (0 empates) | perdida_modelo 1.5975 | acierto_recompensa 0.9329 | recompensa_imaginada_max 0.9936 | entropia 0.1547 | retorno 0.7281 | 0.89M pasos | 42.3 min
+               liga: 87 fotos, rival actual 7x / antiguo 3x
+   [eval it  875] vs aleatorio                | como p1  80.6% | como p2  82.4% | total  81.5% | 585 partidas (0 empates)
+   [eval it  875] vs PPOambosLadosVSRandom    | como p1  74.0% | como p2  68.7% | total  71.4% | 794 partidas (0 empates)
+Iteración  880 | vs rival de entrenamiento: como p1  74.2% | como p2  71.3% | total  72.7% | 381 partidas (0 empates) | perdida_modelo 1.5255 | acierto_recompensa 0.9553 | recompensa_imaginada_max 0.9943 | entropia 0.1482 | retorno 0.7760 | 0.90M pasos | 42.9 min
+               liga: 88 fotos, rival actual 6x / antiguo 4x
+Iteración  890 | vs rival de entrenamiento: como p1  75.6% | como p2  75.4% | total  75.5% | 359 partidas (0 empates) | perdida_modelo 1.5186 | acierto_recompensa 0.9653 | recompensa_imaginada_max 0.9950 | entropia 0.1523 | retorno 0.7388 | 0.91M pasos | 43.4 min
+               liga: 89 fotos, rival actual 7x / antiguo 3x
+Iteración  900 | vs rival de entrenamiento: como p1  73.7% | como p2  73.3% | total  73.5% | 400 partidas (0 empates) | perdida_modelo 1.6171 | acierto_recompensa 0.9402 | recompensa_imaginada_max 0.9951 | entropia 0.1550 | retorno 0.6884 | 0.92M pasos | 44.0 min
+               liga: 90 fotos, rival actual 4x / antiguo 6x
+   [eval it  900] vs aleatorio                | como p1  78.0% | como p2  83.3% | total  80.6% | 592 partidas (0 empates)
+   [eval it  900] vs PPOambosLadosVSRandom    | como p1  71.3% | como p2  69.9% | total  70.6% | 785 partidas (0 empates)
+Iteración  910 | vs rival de entrenamiento: como p1  74.5% | como p2  81.5% | total  77.9% | 385 partidas (0 empates) | perdida_modelo 1.5828 | acierto_recompensa 0.9574 | recompensa_imaginada_max 0.9936 | entropia 0.1651 | retorno 0.6743 | 0.93M pasos | 44.6 min
+               liga: 91 fotos, rival actual 5x / antiguo 5x
+Iteración  920 | vs rival de entrenamiento: como p1  72.9% | como p2  66.7% | total  69.8% | 344 partidas (0 empates) | perdida_modelo 1.6071 | acierto_recompensa 0.9686 | recompensa_imaginada_max 0.9943 | entropia 0.1488 | retorno 0.7108 | 0.94M pasos | 45.1 min
+               liga: 92 fotos, rival actual 8x / antiguo 2x
+   [eval it  925] vs aleatorio                | como p1  80.0% | como p2  82.0% | total  81.0% | 605 partidas (0 empates)
+   [eval it  925] vs PPOambosLadosVSRandom    | como p1  71.5% | como p2  75.4% | total  73.4% | 789 partidas (0 empates)
+Iteración  930 | vs rival de entrenamiento: como p1  72.4% | como p2  73.2% | total  72.8% | 390 partidas (0 empates) | perdida_modelo 1.5967 | acierto_recompensa 0.9627 | recompensa_imaginada_max 0.9951 | entropia 0.1708 | retorno 0.6454 | 0.95M pasos | 45.7 min
+               liga: 93 fotos, rival actual 4x / antiguo 6x
+Iteración  940 | vs rival de entrenamiento: como p1  71.5% | como p2  68.8% | total  70.1% | 381 partidas (0 empates) | perdida_modelo 1.6096 | acierto_recompensa 0.9574 | recompensa_imaginada_max 0.9953 | entropia 0.1516 | retorno 0.6788 | 0.96M pasos | 46.2 min
+               liga: 94 fotos, rival actual 5x / antiguo 5x
+Iteración  950 | vs rival de entrenamiento: como p1  76.2% | como p2  81.3% | total  78.8% | 415 partidas (0 empates) | perdida_modelo 1.5100 | acierto_recompensa 0.9569 | recompensa_imaginada_max 0.9959 | entropia 0.1485 | retorno 0.7141 | 0.97M pasos | 46.7 min
+               liga: 95 fotos, rival actual 4x / antiguo 6x
+   [eval it  950] vs aleatorio                | como p1  80.7% | como p2  76.9% | total  78.8% | 584 partidas (0 empates)
+   [eval it  950] vs PPOambosLadosVSRandom    | como p1  71.5% | como p2  74.8% | total  73.1% | 767 partidas (0 empates)
+Iteración  960 | vs rival de entrenamiento: como p1  72.2% | como p2  71.5% | total  71.8% | 380 partidas (0 empates) | perdida_modelo 1.4717 | acierto_recompensa 0.9574 | recompensa_imaginada_max 0.9950 | entropia 0.1510 | retorno 0.6625 | 0.98M pasos | 47.3 min
+               liga: 96 fotos, rival actual 6x / antiguo 4x
+Iteración  970 | vs rival de entrenamiento: como p1  66.3% | como p2  73.7% | total  70.1% | 351 partidas (0 empates) | perdida_modelo 1.6635 | acierto_recompensa 0.9427 | recompensa_imaginada_max 0.9961 | entropia 0.1495 | retorno 0.6890 | 0.99M pasos | 47.8 min
+               liga: 97 fotos, rival actual 8x / antiguo 2x
+   [eval it  975] vs aleatorio                | como p1  79.8% | como p2  81.3% | total  80.6% | 576 partidas (0 empates)
+   [eval it  975] vs PPOambosLadosVSRandom    | como p1  72.3% | como p2  70.3% | total  71.3% | 763 partidas (0 empates)
+Iteración  980 | vs rival de entrenamiento: como p1  69.9% | como p2  75.3% | total  72.6% | 347 partidas (0 empates) | perdida_modelo 1.4802 | acierto_recompensa 0.9722 | recompensa_imaginada_max 0.9953 | entropia 0.1542 | retorno 0.7379 | 1.00M pasos | 48.3 min
+               liga: 98 fotos, rival actual 3x / antiguo 7x
+Iteración  990 | vs rival de entrenamiento: como p1  81.8% | como p2  78.9% | total  80.4% | 397 partidas (0 empates) | perdida_modelo 1.5583 | acierto_recompensa 0.9645 | recompensa_imaginada_max 0.9958 | entropia 0.1496 | retorno 0.7005 | 1.01M pasos | 48.9 min
+               liga: 99 fotos, rival actual 4x / antiguo 6x
+Iteración 1000 | vs rival de entrenamiento: como p1  62.7% | como p2  72.9% | total  68.0% | 319 partidas (0 empates) | perdida_modelo 1.4795 | acierto_recompensa 0.9433 | recompensa_imaginada_max 0.9956 | entropia 0.1477 | retorno 0.6980 | 1.02M pasos | 49.4 min
+               liga: 100 fotos, rival actual 5x / antiguo 5x
+   [eval it 1000] vs aleatorio                | como p1  77.5% | como p2  84.2% | total  81.0% | 600 partidas (0 empates)
+   [eval it 1000] vs PPOambosLadosVSRandom    | como p1  67.5% | como p2  73.2% | total  70.4% | 767 partidas (0 empates)
+Modelo guardado en agentes_entrenados/dreamer_liga_s1_largo.pt
+Terminated footsies server process (PID: 13509).
+Terminated footsies server process (PID: 13586).

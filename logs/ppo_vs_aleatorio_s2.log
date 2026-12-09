@@ -1,0 +1,100 @@
+Entrenando ppo en modo vs_aleatorio, semilla 2, 500 iteraciones → ppo_vs_aleatorio_s2
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '34693']
+Launched headless footsies binary on port 34693.
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '38271']
+Launched headless footsies binary on port 38271.
+   [eval it    0] vs aleatorio                | como p1  56.6% | como p2  45.3% | total  50.9% | 106 partidas (0 empates)
+   [eval it    0] vs PPOambosLadosVSRandom    | como p1  14.8% | como p2  13.4% | total  14.1% | 375 partidas (0 empates)
+Iteración   10 | vs rival de entrenamiento: como p1  51.2% | como p2  47.7% | total  49.3% | 444 partidas (0 empates) | entropia 2.1753 | approx_kl 0.0012 | clipfrac 0.0000 | 0.08M pasos | 0.4 min
+Iteración   20 | vs rival de entrenamiento: como p1  53.9% | como p2  55.4% | total  54.7% | 521 partidas (0 empates) | entropia 2.1588 | approx_kl 0.0001 | clipfrac 0.0000 | 0.16M pasos | 0.7 min
+   [eval it   25] vs aleatorio                | como p1  58.2% | como p2  62.9% | total  60.4% | 149 partidas (0 empates)
+   [eval it   25] vs PPOambosLadosVSRandom    | como p1  16.8% | como p2  15.0% | total  15.9% | 428 partidas (0 empates)
+Iteración   30 | vs rival de entrenamiento: como p1  59.2% | como p2  54.1% | total  56.5% | 703 partidas (0 empates) | entropia 1.7849 | approx_kl 0.0051 | clipfrac 0.0000 | 0.25M pasos | 1.2 min
+Iteración   40 | vs rival de entrenamiento: como p1  63.5% | como p2  62.4% | total  63.0% | 945 partidas (0 empates) | entropia 1.8067 | approx_kl 0.0008 | clipfrac 0.0000 | 0.33M pasos | 1.7 min
+Iteración   50 | vs rival de entrenamiento: como p1  60.2% | como p2  58.5% | total  59.4% | 869 partidas (0 empates) | entropia 1.7626 | approx_kl 0.0017 | clipfrac 0.0000 | 0.41M pasos | 2.0 min
+   [eval it   50] vs aleatorio                | como p1  62.2% | como p2  63.0% | total  62.6% | 171 partidas (0 empates)
+   [eval it   50] vs PPOambosLadosVSRandom    | como p1  19.9% | como p2  20.9% | total  20.4% | 392 partidas (0 empates)
+Iteración   60 | vs rival de entrenamiento: como p1  64.2% | como p2  60.9% | total  62.6% | 792 partidas (0 empates) | entropia 2.0203 | approx_kl 0.0058 | clipfrac 0.0557 | 0.49M pasos | 2.6 min
+Iteración   70 | vs rival de entrenamiento: como p1  59.8% | como p2  60.1% | total  59.9% | 654 partidas (0 empates) | entropia 1.9325 | approx_kl 0.0010 | clipfrac 0.0000 | 0.57M pasos | 2.9 min
+   [eval it   75] vs aleatorio                | como p1  59.8% | como p2  58.7% | total  59.3% | 150 partidas (0 empates)
+   [eval it   75] vs PPOambosLadosVSRandom    | como p1  17.6% | como p2  17.3% | total  17.4% | 384 partidas (0 empates)
+Iteración   80 | vs rival de entrenamiento: como p1  63.6% | como p2  64.2% | total  63.9% | 883 partidas (0 empates) | entropia 1.7581 | approx_kl 0.0028 | clipfrac 0.0000 | 0.66M pasos | 3.5 min
+Iteración   90 | vs rival de entrenamiento: como p1  65.1% | como p2  61.4% | total  63.3% | 1026 partidas (0 empates) | entropia 1.8026 | approx_kl 0.0037 | clipfrac 0.0063 | 0.74M pasos | 3.9 min
+Iteración  100 | vs rival de entrenamiento: como p1  65.3% | como p2  64.9% | total  65.1% | 971 partidas (0 empates) | entropia 1.9038 | approx_kl 0.0027 | clipfrac 0.0000 | 0.82M pasos | 4.3 min
+   [eval it  100] vs aleatorio                | como p1  71.6% | como p2  66.7% | total  69.0% | 184 partidas (0 empates)
+   [eval it  100] vs PPOambosLadosVSRandom    | como p1  17.8% | como p2  15.9% | total  16.8% | 463 partidas (0 empates)
+Iteración  110 | vs rival de entrenamiento: como p1  62.9% | como p2  60.2% | total  61.6% | 1063 partidas (0 empates) | entropia 1.8224 | approx_kl 0.0013 | clipfrac 0.0000 | 0.90M pasos | 5.0 min
+Iteración  120 | vs rival de entrenamiento: como p1  65.6% | como p2  63.0% | total  64.3% | 1113 partidas (0 empates) | entropia 1.8296 | approx_kl 0.0038 | clipfrac 0.0161 | 0.98M pasos | 5.5 min
+   [eval it  125] vs aleatorio                | como p1  58.6% | como p2  62.8% | total  60.6% | 193 partidas (0 empates)
+   [eval it  125] vs PPOambosLadosVSRandom    | como p1  16.6% | como p2  13.8% | total  15.1% | 482 partidas (0 empates)
+Iteración  130 | vs rival de entrenamiento: como p1  64.7% | como p2  63.9% | total  64.3% | 1087 partidas (0 empates) | entropia 1.8910 | approx_kl 0.0062 | clipfrac 0.0298 | 1.06M pasos | 6.1 min
+Iteración  140 | vs rival de entrenamiento: como p1  66.6% | como p2  64.5% | total  65.6% | 1122 partidas (0 empates) | entropia 1.7824 | approx_kl 0.0025 | clipfrac 0.0005 | 1.15M pasos | 6.5 min
+Iteración  150 | vs rival de entrenamiento: como p1  66.0% | como p2  65.3% | total  65.6% | 1205 partidas (0 empates) | entropia 1.8311 | approx_kl 0.0036 | clipfrac 0.0044 | 1.23M pasos | 7.0 min
+   [eval it  150] vs aleatorio                | como p1  63.8% | como p2  69.0% | total  66.4% | 259 partidas (0 empates)
+   [eval it  150] vs PPOambosLadosVSRandom    | como p1  23.3% | como p2  17.2% | total  20.2% | 525 partidas (0 empates)
+Iteración  160 | vs rival de entrenamiento: como p1  64.5% | como p2  65.1% | total  64.8% | 1216 partidas (0 empates) | entropia 1.9123 | approx_kl 0.0013 | clipfrac 0.0000 | 1.31M pasos | 7.7 min
+Iteración  170 | vs rival de entrenamiento: como p1  66.5% | como p2  66.6% | total  66.5% | 995 partidas (0 empates) | entropia 1.9645 | approx_kl 0.0080 | clipfrac 0.0884 | 1.39M pasos | 8.2 min
+   [eval it  175] vs aleatorio                | como p1  66.4% | como p2  66.3% | total  66.4% | 211 partidas (0 empates)
+   [eval it  175] vs PPOambosLadosVSRandom    | como p1  15.4% | como p2  19.6% | total  17.4% | 459 partidas (0 empates)
+Iteración  180 | vs rival de entrenamiento: como p1  63.6% | como p2  67.3% | total  65.4% | 1031 partidas (0 empates) | entropia 1.9839 | approx_kl 0.0007 | clipfrac 0.0000 | 1.47M pasos | 8.8 min
+Iteración  190 | vs rival de entrenamiento: como p1  67.1% | como p2  65.7% | total  66.4% | 1107 partidas (0 empates) | entropia 1.7690 | approx_kl 0.0024 | clipfrac 0.0005 | 1.56M pasos | 9.3 min
+Iteración  200 | vs rival de entrenamiento: como p1  67.4% | como p2  67.6% | total  67.5% | 1230 partidas (0 empates) | entropia 1.9206 | approx_kl 0.0010 | clipfrac 0.0000 | 1.64M pasos | 9.7 min
+   [eval it  200] vs aleatorio                | como p1  65.2% | como p2  65.4% | total  65.3% | 219 partidas (0 empates)
+   [eval it  200] vs PPOambosLadosVSRandom    | como p1  20.1% | como p2  22.1% | total  21.1% | 478 partidas (0 empates)
+Iteración  210 | vs rival de entrenamiento: como p1  65.1% | como p2  66.4% | total  65.7% | 1232 partidas (0 empates) | entropia 1.8575 | approx_kl 0.0015 | clipfrac 0.0000 | 1.72M pasos | 10.4 min
+Iteración  220 | vs rival de entrenamiento: como p1  71.6% | como p2  69.5% | total  70.6% | 1255 partidas (0 empates) | entropia 1.8128 | approx_kl 0.0016 | clipfrac 0.0000 | 1.80M pasos | 10.9 min
+   [eval it  225] vs aleatorio                | como p1  77.3% | como p2  75.6% | total  76.5% | 272 partidas (0 empates)
+   [eval it  225] vs PPOambosLadosVSRandom    | como p1  25.8% | como p2  25.2% | total  25.5% | 490 partidas (0 empates)
+Iteración  230 | vs rival de entrenamiento: como p1  67.6% | como p2  70.5% | total  69.0% | 1357 partidas (0 empates) | entropia 1.6776 | approx_kl 0.0012 | clipfrac 0.0000 | 1.88M pasos | 11.6 min
+Iteración  240 | vs rival de entrenamiento: como p1  73.6% | como p2  71.9% | total  72.7% | 1622 partidas (0 empates) | entropia 1.5179 | approx_kl 0.0028 | clipfrac 0.0029 | 1.97M pasos | 12.1 min
+Iteración  250 | vs rival de entrenamiento: como p1  73.0% | como p2  73.5% | total  73.2% | 1681 partidas (0 empates) | entropia 1.5476 | approx_kl 0.0018 | clipfrac 0.0005 | 2.05M pasos | 12.5 min
+   [eval it  250] vs aleatorio                | como p1  66.4% | como p2  72.6% | total  69.7% | 307 partidas (0 empates)
+   [eval it  250] vs PPOambosLadosVSRandom    | como p1  32.5% | como p2  31.3% | total  31.9% | 517 partidas (0 empates)
+Iteración  260 | vs rival de entrenamiento: como p1  74.5% | como p2  72.3% | total  73.4% | 1617 partidas (0 empates) | entropia 1.5504 | approx_kl 0.0050 | clipfrac 0.0405 | 2.13M pasos | 13.2 min
+Iteración  270 | vs rival de entrenamiento: como p1  73.4% | como p2  76.4% | total  74.9% | 1623 partidas (0 empates) | entropia 1.4603 | approx_kl 0.0050 | clipfrac 0.0151 | 2.21M pasos | 13.7 min
+   [eval it  275] vs aleatorio                | como p1  77.5% | como p2  82.1% | total  79.8% | 302 partidas (0 empates)
+   [eval it  275] vs PPOambosLadosVSRandom    | como p1  24.4% | como p2  31.7% | total  28.2% | 444 partidas (0 empates)
+Iteración  280 | vs rival de entrenamiento: como p1  75.1% | como p2  76.0% | total  75.5% | 1640 partidas (0 empates) | entropia 1.4651 | approx_kl 0.0057 | clipfrac 0.0630 | 2.29M pasos | 14.4 min
+Iteración  290 | vs rival de entrenamiento: como p1  77.9% | como p2  76.8% | total  77.4% | 1705 partidas (0 empates) | entropia 1.3054 | approx_kl 0.0043 | clipfrac 0.0396 | 2.38M pasos | 14.7 min
+Iteración  300 | vs rival de entrenamiento: como p1  78.3% | como p2  78.9% | total  78.6% | 1825 partidas (0 empates) | entropia 1.2053 | approx_kl 0.0008 | clipfrac 0.0015 | 2.46M pasos | 15.2 min
+   [eval it  300] vs aleatorio                | como p1  70.5% | como p2  68.4% | total  69.4% | 340 partidas (0 empates)
+   [eval it  300] vs PPOambosLadosVSRandom    | como p1  34.2% | como p2  34.8% | total  34.5% | 484 partidas (0 empates)
+Iteración  310 | vs rival de entrenamiento: como p1  78.4% | como p2  77.1% | total  77.7% | 1926 partidas (0 empates) | entropia 1.2550 | approx_kl 0.0022 | clipfrac 0.0083 | 2.54M pasos | 15.8 min
+Iteración  320 | vs rival de entrenamiento: como p1  76.3% | como p2  76.8% | total  76.5% | 1867 partidas (0 empates) | entropia 1.3547 | approx_kl 0.0037 | clipfrac 0.0308 | 2.62M pasos | 16.1 min
+   [eval it  325] vs aleatorio                | como p1  81.7% | como p2  77.9% | total  79.8% | 332 partidas (0 empates)
+   [eval it  325] vs PPOambosLadosVSRandom    | como p1  28.8% | como p2  35.3% | total  32.1% | 471 partidas (0 empates)
+Iteración  330 | vs rival de entrenamiento: como p1  78.2% | como p2  77.5% | total  77.9% | 1906 partidas (0 empates) | entropia 1.2033 | approx_kl 0.0047 | clipfrac 0.0669 | 2.70M pasos | 16.8 min
+Iteración  340 | vs rival de entrenamiento: como p1  78.2% | como p2  77.9% | total  78.0% | 2066 partidas (0 empates) | entropia 1.0948 | approx_kl 0.0017 | clipfrac 0.0122 | 2.79M pasos | 17.3 min
+Iteración  350 | vs rival de entrenamiento: como p1  81.9% | como p2  79.5% | total  80.6% | 2062 partidas (0 empates) | entropia 1.1929 | approx_kl 0.0022 | clipfrac 0.0166 | 2.87M pasos | 17.8 min
+   [eval it  350] vs aleatorio                | como p1  77.8% | como p2  79.5% | total  78.7% | 385 partidas (0 empates)
+   [eval it  350] vs PPOambosLadosVSRandom    | como p1  34.5% | como p2  38.6% | total  36.7% | 466 partidas (0 empates)
+Iteración  360 | vs rival de entrenamiento: como p1  81.0% | como p2  80.2% | total  80.6% | 2074 partidas (0 empates) | entropia 1.0825 | approx_kl 0.0011 | clipfrac 0.0005 | 2.95M pasos | 18.3 min
+Iteración  370 | vs rival de entrenamiento: como p1  81.7% | como p2  80.8% | total  81.2% | 2035 partidas (0 empates) | entropia 1.0862 | approx_kl 0.0026 | clipfrac 0.0146 | 3.03M pasos | 18.7 min
+   [eval it  375] vs aleatorio                | como p1  84.6% | como p2  79.6% | total  82.0% | 378 partidas (0 empates)
+   [eval it  375] vs PPOambosLadosVSRandom    | como p1  49.5% | como p2  46.5% | total  48.0% | 419 partidas (0 empates)
+Iteración  380 | vs rival de entrenamiento: como p1  79.1% | como p2  80.1% | total  79.6% | 1951 partidas (0 empates) | entropia 1.1545 | approx_kl 0.0041 | clipfrac 0.0596 | 3.11M pasos | 19.3 min
+Iteración  390 | vs rival de entrenamiento: como p1  83.4% | como p2  81.7% | total  82.5% | 2009 partidas (0 empates) | entropia 1.0373 | approx_kl 0.0016 | clipfrac 0.0054 | 3.19M pasos | 19.7 min
+Iteración  400 | vs rival de entrenamiento: como p1  82.5% | como p2  83.7% | total  83.1% | 2110 partidas (0 empates) | entropia 1.0912 | approx_kl 0.0027 | clipfrac 0.0278 | 3.28M pasos | 20.1 min
+   [eval it  400] vs aleatorio                | como p1  83.1% | como p2  80.5% | total  81.7% | 393 partidas (0 empates)
+   [eval it  400] vs PPOambosLadosVSRandom    | como p1  44.6% | como p2  41.3% | total  42.9% | 415 partidas (0 empates)
+Iteración  410 | vs rival de entrenamiento: como p1  83.3% | como p2  84.1% | total  83.7% | 2040 partidas (0 empates) | entropia 1.1760 | approx_kl 0.0038 | clipfrac 0.0420 | 3.36M pasos | 20.7 min
+Iteración  420 | vs rival de entrenamiento: como p1  79.5% | como p2  81.6% | total  80.6% | 1999 partidas (0 empates) | entropia 0.9936 | approx_kl 0.0014 | clipfrac 0.0132 | 3.44M pasos | 21.1 min
+   [eval it  425] vs aleatorio                | como p1  80.4% | como p2  87.1% | total  83.7% | 393 partidas (0 empates)
+   [eval it  425] vs PPOambosLadosVSRandom    | como p1  45.5% | como p2  44.3% | total  44.8% | 388 partidas (0 empates)
+Iteración  430 | vs rival de entrenamiento: como p1  84.3% | como p2  82.8% | total  83.6% | 2094 partidas (0 empates) | entropia 0.8850 | approx_kl 0.0014 | clipfrac 0.0146 | 3.52M pasos | 21.7 min
+Iteración  440 | vs rival de entrenamiento: como p1  83.1% | como p2  86.3% | total  84.8% | 2056 partidas (0 empates) | entropia 1.0276 | approx_kl 0.0020 | clipfrac 0.0215 | 3.60M pasos | 22.1 min
+Iteración  450 | vs rival de entrenamiento: como p1  86.5% | como p2  82.5% | total  84.5% | 1986 partidas (0 empates) | entropia 1.1277 | approx_kl 0.0017 | clipfrac 0.0083 | 3.69M pasos | 22.6 min
+   [eval it  450] vs aleatorio                | como p1  84.2% | como p2  86.0% | total  85.1% | 382 partidas (0 empates)
+   [eval it  450] vs PPOambosLadosVSRandom    | como p1  49.7% | como p2  48.1% | total  48.9% | 374 partidas (0 empates)
+Iteración  460 | vs rival de entrenamiento: como p1  85.2% | como p2  80.4% | total  82.8% | 2039 partidas (0 empates) | entropia 1.0920 | approx_kl 0.0046 | clipfrac 0.0581 | 3.77M pasos | 23.1 min
+Iteración  470 | vs rival de entrenamiento: como p1  87.6% | como p2  84.7% | total  86.2% | 2096 partidas (0 empates) | entropia 1.1155 | approx_kl 0.0016 | clipfrac 0.0000 | 3.85M pasos | 23.5 min
+   [eval it  475] vs aleatorio                | como p1  89.6% | como p2  83.7% | total  86.6% | 396 partidas (0 empates)
+   [eval it  475] vs PPOambosLadosVSRandom    | como p1  53.3% | como p2  55.3% | total  54.3% | 394 partidas (0 empates)
+Iteración  480 | vs rival de entrenamiento: como p1  86.9% | como p2  87.9% | total  87.4% | 2135 partidas (0 empates) | entropia 1.0015 | approx_kl 0.0008 | clipfrac 0.0005 | 3.93M pasos | 24.1 min
+Iteración  490 | vs rival de entrenamiento: como p1  87.6% | como p2  87.5% | total  87.6% | 2147 partidas (0 empates) | entropia 1.0196 | approx_kl 0.0008 | clipfrac 0.0044 | 4.01M pasos | 24.5 min
+Iteración  500 | vs rival de entrenamiento: como p1  86.9% | como p2  87.2% | total  87.0% | 2149 partidas (0 empates) | entropia 1.0444 | approx_kl 0.0037 | clipfrac 0.0415 | 4.10M pasos | 25.0 min
+   [eval it  500] vs aleatorio                | como p1  84.0% | como p2  84.4% | total  84.2% | 411 partidas (0 empates)
+   [eval it  500] vs PPOambosLadosVSRandom    | como p1  54.1% | como p2  47.4% | total  50.7% | 416 partidas (0 empates)
+Modelo guardado en agentes_entrenados/ppo_vs_aleatorio_s2.pt
+Terminated footsies server process (PID: 2715).
+Terminated footsies server process (PID: 2864).

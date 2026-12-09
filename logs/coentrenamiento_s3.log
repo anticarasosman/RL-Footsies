@@ -1,0 +1,289 @@
+Coentrenando PPO (1 it/ronda) y Dreamer (2 it/ronda), 500 rondas, semilla 3
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '46711']
+Launched headless footsies binary on port 46711.
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '45363']
+Launched headless footsies binary on port 45363.
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '43527']
+Launched headless footsies binary on port 43527.
+Dreamer en cuda, 702,304 parámetros
+   PPO:
+   [eval it    0] vs aleatorio                | como p1  58.1% | como p2  51.3% | total  54.9% | 82 partidas (0 empates)
+   [eval it    0] vs PPOambosLadosVSRandom    | como p1  12.3% | como p2  13.3% | total  12.8% | 376 partidas (0 empates)
+   Dreamer:
+   [eval it    0] vs aleatorio                | como p1  60.0% | como p2  50.0% | total  55.2% | 58 partidas (0 empates)
+   [eval it    0] vs PPOambosLadosVSRandom    | como p1  14.1% | como p2  16.7% | total  15.4% | 337 partidas (0 empates)
+── Ronda 10 ──
+PPO     Iteración   10 | vs rival de entrenamiento: como p1  49.3% | como p2  50.4% | total  49.8% | 544 partidas (0 empates) | entropia 2.1582 | approx_kl 0.0006 | clipfrac 0.0000 | 0.08M pasos | 1.3 min
+Dreamer Iteración   20 | vs rival de entrenamiento: como p1  57.6% | como p2  48.3% | total  53.8% | 145 partidas (0 empates) | perdida_modelo 8.0489 | acierto_recompensa 0.0007 | recompensa_imaginada_max 0.0020 | entropia 2.1533 | retorno 0.0160 | 0.02M pasos | 1.3 min
+── Ronda 20 ──
+PPO     Iteración   20 | vs rival de entrenamiento: como p1  51.0% | como p2  54.8% | total  52.9% | 896 partidas (0 empates) | entropia 2.1493 | approx_kl 0.0006 | clipfrac 0.0000 | 0.16M pasos | 2.6 min
+Dreamer Iteración   40 | vs rival de entrenamiento: como p1  35.8% | como p2  41.4% | total  38.7% | 217 partidas (0 empates) | perdida_modelo 6.0709 | acierto_recompensa 0.0000 | recompensa_imaginada_max 0.0008 | entropia 2.1844 | retorno 0.0023 | 0.04M pasos | 2.6 min
+   PPO:
+   [eval it   25] vs aleatorio                | como p1  54.1% | como p2  57.6% | total  55.9% | 127 partidas (0 empates)
+   [eval it   25] vs PPOambosLadosVSRandom    | como p1  18.7% | como p2  15.0% | total  16.8% | 411 partidas (0 empates)
+   Dreamer:
+   [eval it   50] vs aleatorio                | como p1  50.9% | como p2  53.8% | total  52.4% | 105 partidas (0 empates)
+   [eval it   50] vs PPOambosLadosVSRandom    | como p1  17.6% | como p2  17.3% | total  17.5% | 389 partidas (0 empates)
+── Ronda 30 ──
+PPO     Iteración   30 | vs rival de entrenamiento: como p1  57.3% | como p2  54.5% | total  55.8% | 736 partidas (0 empates) | entropia 2.0734 | approx_kl 0.0011 | clipfrac 0.0000 | 0.25M pasos | 4.2 min
+Dreamer Iteración   60 | vs rival de entrenamiento: como p1  32.6% | como p2  31.2% | total  32.0% | 169 partidas (0 empates) | perdida_modelo 4.7735 | acierto_recompensa 0.0010 | recompensa_imaginada_max 0.0025 | entropia 2.1755 | retorno -0.0140 | 0.06M pasos | 4.2 min
+── Ronda 40 ──
+PPO     Iteración   40 | vs rival de entrenamiento: como p1  55.3% | como p2  55.8% | total  55.6% | 907 partidas (0 empates) | entropia 1.9178 | approx_kl 0.0024 | clipfrac 0.0000 | 0.33M pasos | 5.5 min
+Dreamer Iteración   80 | vs rival de entrenamiento: como p1  42.4% | como p2  47.0% | total  44.5% | 218 partidas (0 empates) | perdida_modelo 4.2509 | acierto_recompensa 0.0005 | recompensa_imaginada_max 0.0019 | entropia 2.1684 | retorno -0.0220 | 0.08M pasos | 5.5 min
+── Ronda 50 ──
+PPO     Iteración   50 | vs rival de entrenamiento: como p1  52.1% | como p2  62.4% | total  57.4% | 816 partidas (0 empates) | entropia 2.0808 | approx_kl 0.0012 | clipfrac 0.0000 | 0.41M pasos | 6.8 min
+Dreamer Iteración  100 | vs rival de entrenamiento: como p1  39.5% | como p2  37.9% | total  38.8% | 209 partidas (0 empates) | perdida_modelo 4.3982 | acierto_recompensa 0.0016 | recompensa_imaginada_max 0.0028 | entropia 2.1832 | retorno -0.0422 | 0.10M pasos | 6.8 min
+   PPO:
+   [eval it   50] vs aleatorio                | como p1  67.1% | como p2  59.3% | total  63.6% | 132 partidas (0 empates)
+   [eval it   50] vs PPOambosLadosVSRandom    | como p1  18.3% | como p2  20.1% | total  19.2% | 390 partidas (0 empates)
+   Dreamer:
+   [eval it  100] vs aleatorio                | como p1  42.2% | como p2  50.0% | total  46.2% | 93 partidas (0 empates)
+   [eval it  100] vs PPOambosLadosVSRandom    | como p1  16.4% | como p2  13.5% | total  14.9% | 377 partidas (0 empates)
+── Ronda 60 ──
+PPO     Iteración   60 | vs rival de entrenamiento: como p1  57.9% | como p2  63.9% | total  60.9% | 864 partidas (0 empates) | entropia 1.9349 | approx_kl 0.0041 | clipfrac 0.0000 | 0.49M pasos | 8.4 min
+Dreamer Iteración  120 | vs rival de entrenamiento: como p1  34.0% | como p2  34.0% | total  34.0% | 200 partidas (0 empates) | perdida_modelo 3.8859 | acierto_recompensa 0.0010 | recompensa_imaginada_max 0.0032 | entropia 2.1828 | retorno -0.0629 | 0.12M pasos | 8.4 min
+── Ronda 70 ──
+PPO     Iteración   70 | vs rival de entrenamiento: como p1  62.1% | como p2  66.5% | total  64.3% | 1119 partidas (0 empates) | entropia 1.8351 | approx_kl 0.0018 | clipfrac 0.0000 | 0.57M pasos | 9.8 min
+Dreamer Iteración  140 | vs rival de entrenamiento: como p1  44.1% | como p2  30.1% | total  37.4% | 281 partidas (0 empates) | perdida_modelo 3.9494 | acierto_recompensa 0.0346 | recompensa_imaginada_max 0.0739 | entropia 2.1537 | retorno -0.0763 | 0.14M pasos | 9.8 min
+   PPO:
+   [eval it   75] vs aleatorio                | como p1  57.6% | como p2  60.7% | total  59.2% | 174 partidas (0 empates)
+   [eval it   75] vs PPOambosLadosVSRandom    | como p1  20.9% | como p2  18.4% | total  19.6% | 423 partidas (0 empates)
+   Dreamer:
+   [eval it  150] vs aleatorio                | como p1  47.6% | como p2  36.4% | total  43.8% | 32 partidas (0 empates)
+   [eval it  150] vs PPOambosLadosVSRandom    | como p1   8.0% | como p2   8.2% | total   8.1% | 284 partidas (0 empates)
+── Ronda 80 ──
+PPO     Iteración   80 | vs rival de entrenamiento: como p1  59.0% | como p2  61.3% | total  60.2% | 618 partidas (0 empates) | entropia 1.9217 | approx_kl 0.0017 | clipfrac 0.0000 | 0.66M pasos | 11.5 min
+Dreamer Iteración  160 | vs rival de entrenamiento: como p1  49.4% | como p2  42.9% | total  46.5% | 155 partidas (0 empates) | perdida_modelo 3.6646 | acierto_recompensa 0.1783 | recompensa_imaginada_max 0.3472 | entropia 1.7784 | retorno -0.0618 | 0.16M pasos | 11.5 min
+── Ronda 90 ──
+PPO     Iteración   90 | vs rival de entrenamiento: como p1  60.2% | como p2  58.7% | total  59.5% | 674 partidas (0 empates) | entropia 1.8968 | approx_kl 0.0011 | clipfrac 0.0000 | 0.74M pasos | 12.8 min
+Dreamer Iteración  180 | vs rival de entrenamiento: como p1  38.7% | como p2  44.8% | total  41.8% | 189 partidas (0 empates) | perdida_modelo 3.5675 | acierto_recompensa 0.3847 | recompensa_imaginada_max 0.6048 | entropia 1.6946 | retorno -0.0435 | 0.18M pasos | 12.8 min
+── Ronda 100 ──
+PPO     Iteración  100 | vs rival de entrenamiento: como p1  56.2% | como p2  54.9% | total  55.5% | 1059 partidas (0 empates) | entropia 1.8865 | approx_kl 0.0022 | clipfrac 0.0000 | 0.82M pasos | 14.2 min
+Dreamer Iteración  200 | vs rival de entrenamiento: como p1  48.1% | como p2  41.0% | total  44.4% | 277 partidas (0 empates) | perdida_modelo 3.4077 | acierto_recompensa 0.6032 | recompensa_imaginada_max 0.7433 | entropia 1.2992 | retorno -0.0443 | 0.20M pasos | 14.2 min
+   PPO:
+   [eval it  100] vs aleatorio                | como p1  65.5% | como p2  65.8% | total  65.6% | 227 partidas (0 empates)
+   [eval it  100] vs PPOambosLadosVSRandom    | como p1  23.5% | como p2  17.2% | total  20.3% | 482 partidas (0 empates)
+   Dreamer:
+   [eval it  200] vs aleatorio                | como p1  60.7% | como p2  56.2% | total  58.3% | 60 partidas (0 empates)
+   [eval it  200] vs PPOambosLadosVSRandom    | como p1  11.3% | como p2   9.5% | total  10.3% | 358 partidas (0 empates)
+── Ronda 110 ──
+PPO     Iteración  110 | vs rival de entrenamiento: como p1  59.3% | como p2  60.7% | total  60.0% | 1371 partidas (0 empates) | entropia 1.7083 | approx_kl 0.0058 | clipfrac 0.0698 | 0.90M pasos | 16.0 min
+Dreamer Iteración  220 | vs rival de entrenamiento: como p1  34.6% | como p2  33.9% | total  34.3% | 321 partidas (0 empates) | perdida_modelo 3.3308 | acierto_recompensa 0.5827 | recompensa_imaginada_max 0.8247 | entropia 1.4509 | retorno -0.0126 | 0.23M pasos | 16.0 min
+── Ronda 120 ──
+PPO     Iteración  120 | vs rival de entrenamiento: como p1  64.1% | como p2  65.5% | total  64.8% | 1269 partidas (0 empates) | entropia 1.5959 | approx_kl 0.0017 | clipfrac 0.0000 | 0.98M pasos | 17.3 min
+Dreamer Iteración  240 | vs rival de entrenamiento: como p1  30.3% | como p2  33.7% | total  32.1% | 343 partidas (0 empates) | perdida_modelo 3.2388 | acierto_recompensa 0.6711 | recompensa_imaginada_max 0.8684 | entropia 1.5287 | retorno -0.0319 | 0.25M pasos | 17.3 min
+   PPO:
+   [eval it  125] vs aleatorio                | como p1  73.8% | como p2  81.0% | total  77.1% | 262 partidas (0 empates)
+   [eval it  125] vs PPOambosLadosVSRandom    | como p1  40.2% | como p2  40.2% | total  40.2% | 463 partidas (0 empates)
+   Dreamer:
+   [eval it  250] vs aleatorio                | como p1  69.4% | como p2  62.9% | total  66.2% | 71 partidas (0 empates)
+   [eval it  250] vs PPOambosLadosVSRandom    | como p1  16.1% | como p2  18.1% | total  17.2% | 268 partidas (0 empates)
+── Ronda 130 ──
+PPO     Iteración  130 | vs rival de entrenamiento: como p1  70.1% | como p2  69.0% | total  69.6% | 1347 partidas (0 empates) | entropia 1.5380 | approx_kl 0.0016 | clipfrac 0.0029 | 1.06M pasos | 19.0 min
+Dreamer Iteración  260 | vs rival de entrenamiento: como p1  27.2% | como p2  32.7% | total  29.9% | 334 partidas (0 empates) | perdida_modelo 3.1623 | acierto_recompensa 0.6172 | recompensa_imaginada_max 0.9006 | entropia 1.5452 | retorno -0.0077 | 0.27M pasos | 19.0 min
+── Ronda 140 ──
+PPO     Iteración  140 | vs rival de entrenamiento: como p1  74.5% | como p2  72.7% | total  73.6% | 1632 partidas (0 empates) | entropia 1.4205 | approx_kl 0.0036 | clipfrac 0.0020 | 1.15M pasos | 20.4 min
+Dreamer Iteración  280 | vs rival de entrenamiento: como p1  22.1% | como p2  30.9% | total  26.5% | 411 partidas (0 empates) | perdida_modelo 3.0444 | acierto_recompensa 0.5284 | recompensa_imaginada_max 0.9210 | entropia 1.5003 | retorno -0.0036 | 0.29M pasos | 20.4 min
+── Ronda 150 ──
+PPO     Iteración  150 | vs rival de entrenamiento: como p1  74.5% | como p2  78.6% | total  76.5% | 1761 partidas (0 empates) | entropia 1.2721 | approx_kl 0.0019 | clipfrac 0.0020 | 1.23M pasos | 21.8 min
+Dreamer Iteración  300 | vs rival de entrenamiento: como p1  18.9% | como p2  21.5% | total  20.2% | 435 partidas (0 empates) | perdida_modelo 2.8342 | acierto_recompensa 0.8074 | recompensa_imaginada_max 0.9375 | entropia 1.3527 | retorno -0.0223 | 0.31M pasos | 21.8 min
+   PPO:
+   [eval it  150] vs aleatorio                | como p1  78.9% | como p2  76.6% | total  77.8% | 279 partidas (0 empates)
+   [eval it  150] vs PPOambosLadosVSRandom    | como p1  35.3% | como p2  37.0% | total  36.2% | 448 partidas (0 empates)
+   Dreamer:
+   [eval it  300] vs aleatorio                | como p1  56.1% | como p2  60.4% | total  58.2% | 110 partidas (0 empates)
+   [eval it  300] vs PPOambosLadosVSRandom    | como p1  10.7% | como p2  13.5% | total  12.2% | 369 partidas (0 empates)
+── Ronda 160 ──
+PPO     Iteración  160 | vs rival de entrenamiento: como p1  83.7% | como p2  80.8% | total  82.3% | 2080 partidas (0 empates) | entropia 1.1060 | approx_kl 0.0017 | clipfrac 0.0083 | 1.31M pasos | 23.5 min
+Dreamer Iteración  320 | vs rival de entrenamiento: como p1  19.8% | como p2  19.5% | total  19.7% | 539 partidas (0 empates) | perdida_modelo 2.7053 | acierto_recompensa 0.7892 | recompensa_imaginada_max 0.9511 | entropia 1.5104 | retorno 0.0223 | 0.33M pasos | 23.5 min
+── Ronda 170 ──
+PPO     Iteración  170 | vs rival de entrenamiento: como p1  84.9% | como p2  84.5% | total  84.7% | 2360 partidas (0 empates) | entropia 0.9598 | approx_kl 0.0019 | clipfrac 0.0176 | 1.39M pasos | 24.9 min
+Dreamer Iteración  340 | vs rival de entrenamiento: como p1  18.5% | como p2  19.2% | total  18.9% | 593 partidas (0 empates) | perdida_modelo 2.6336 | acierto_recompensa 0.7371 | recompensa_imaginada_max 0.9612 | entropia 1.4011 | retorno -0.0187 | 0.35M pasos | 24.9 min
+   PPO:
+   [eval it  175] vs aleatorio                | como p1  80.2% | como p2  72.5% | total  76.6% | 337 partidas (0 empates)
+   [eval it  175] vs PPOambosLadosVSRandom    | como p1  48.9% | como p2  41.4% | total  45.2% | 462 partidas (0 empates)
+   Dreamer:
+   [eval it  350] vs aleatorio                | como p1  63.1% | como p2  71.9% | total  67.2% | 122 partidas (0 empates)
+   [eval it  350] vs PPOambosLadosVSRandom    | como p1  12.7% | como p2   9.3% | total  11.0% | 419 partidas (0 empates)
+── Ronda 180 ──
+PPO     Iteración  180 | vs rival de entrenamiento: como p1  86.6% | como p2  83.5% | total  85.1% | 2442 partidas (0 empates) | entropia 0.8645 | approx_kl 0.0020 | clipfrac 0.0137 | 1.47M pasos | 26.6 min
+Dreamer Iteración  360 | vs rival de entrenamiento: como p1  17.7% | como p2  13.4% | total  15.5% | 606 partidas (0 empates) | perdida_modelo 2.5185 | acierto_recompensa 0.8334 | recompensa_imaginada_max 0.9687 | entropia 1.4783 | retorno -0.0277 | 0.37M pasos | 26.6 min
+── Ronda 190 ──
+PPO     Iteración  190 | vs rival de entrenamiento: como p1  78.7% | como p2  77.8% | total  78.3% | 2249 partidas (0 empates) | entropia 0.8545 | approx_kl 0.0017 | clipfrac 0.0024 | 1.56M pasos | 28.0 min
+Dreamer Iteración  380 | vs rival de entrenamiento: como p1  23.0% | como p2  21.9% | total  22.5% | 543 partidas (0 empates) | perdida_modelo 2.5737 | acierto_recompensa 0.8656 | recompensa_imaginada_max 0.9731 | entropia 1.8236 | retorno -0.0493 | 0.39M pasos | 28.0 min
+── Ronda 200 ──
+PPO     Iteración  200 | vs rival de entrenamiento: como p1  75.8% | como p2  76.8% | total  76.3% | 1358 partidas (0 empates) | entropia 0.9754 | approx_kl 0.0023 | clipfrac 0.0264 | 1.64M pasos | 29.4 min
+Dreamer Iteración  400 | vs rival de entrenamiento: como p1  22.5% | como p2  23.9% | total  23.2% | 349 partidas (0 empates) | perdida_modelo 2.4248 | acierto_recompensa 0.9222 | recompensa_imaginada_max 0.9789 | entropia 1.5431 | retorno -0.0977 | 0.41M pasos | 29.4 min
+   PPO:
+   [eval it  200] vs aleatorio                | como p1  72.2% | como p2  81.2% | total  76.8% | 332 partidas (0 empates)
+   [eval it  200] vs PPOambosLadosVSRandom    | como p1  45.4% | como p2  51.2% | total  48.5% | 460 partidas (0 empates)
+   Dreamer:
+   [eval it  400] vs aleatorio                | como p1  60.0% | como p2  46.7% | total  52.0% | 25 partidas (0 empates)
+   [eval it  400] vs PPOambosLadosVSRandom    | como p1  14.7% | como p2  16.7% | total  15.7% | 223 partidas (0 empates)
+── Ronda 210 ──
+PPO     Iteración  210 | vs rival de entrenamiento: como p1  78.0% | como p2  71.6% | total  74.8% | 1031 partidas (0 empates) | entropia 0.9576 | approx_kl 0.0016 | clipfrac 0.0039 | 1.72M pasos | 31.1 min
+Dreamer Iteración  420 | vs rival de entrenamiento: como p1  26.7% | como p2  22.1% | total  24.3% | 267 partidas (0 empates) | perdida_modelo 2.4158 | acierto_recompensa 0.8930 | recompensa_imaginada_max 0.9826 | entropia 1.3891 | retorno -0.0844 | 0.43M pasos | 31.1 min
+── Ronda 220 ──
+PPO     Iteración  220 | vs rival de entrenamiento: como p1  74.8% | como p2  71.3% | total  73.1% | 922 partidas (0 empates) | entropia 0.9728 | approx_kl 0.0022 | clipfrac 0.0220 | 1.80M pasos | 32.4 min
+Dreamer Iteración  440 | vs rival de entrenamiento: como p1  23.1% | como p2  27.2% | total  25.1% | 231 partidas (0 empates) | perdida_modelo 2.4463 | acierto_recompensa 0.8734 | recompensa_imaginada_max 0.9852 | entropia 1.3618 | retorno -0.0856 | 0.45M pasos | 32.4 min
+   PPO:
+   [eval it  225] vs aleatorio                | como p1  77.3% | como p2  79.2% | total  78.2% | 377 partidas (0 empates)
+   [eval it  225] vs PPOambosLadosVSRandom    | como p1  55.6% | como p2  56.0% | total  55.8% | 511 partidas (0 empates)
+   Dreamer:
+   [eval it  450] vs aleatorio                | como p1  42.9% | como p2  54.5% | total  50.0% | 18 partidas (0 empates)
+   [eval it  450] vs PPOambosLadosVSRandom    | como p1  21.1% | como p2  26.2% | total  23.8% | 151 partidas (0 empates)
+── Ronda 230 ──
+PPO     Iteración  230 | vs rival de entrenamiento: como p1  74.5% | como p2  68.1% | total  71.4% | 964 partidas (0 empates) | entropia 1.0360 | approx_kl 0.0015 | clipfrac 0.0039 | 1.88M pasos | 34.1 min
+Dreamer Iteración  460 | vs rival de entrenamiento: como p1  31.6% | como p2  29.8% | total  30.6% | 235 partidas (0 empates) | perdida_modelo 2.3478 | acierto_recompensa 0.9275 | recompensa_imaginada_max 0.9869 | entropia 1.2579 | retorno -0.1495 | 0.47M pasos | 34.1 min
+── Ronda 240 ──
+PPO     Iteración  240 | vs rival de entrenamiento: como p1  77.8% | como p2  74.7% | total  76.3% | 760 partidas (0 empates) | entropia 1.0158 | approx_kl 0.0016 | clipfrac 0.0083 | 1.97M pasos | 35.4 min
+Dreamer Iteración  480 | vs rival de entrenamiento: como p1  27.3% | como p2  20.4% | total  23.6% | 191 partidas (0 empates) | perdida_modelo 2.2106 | acierto_recompensa 0.8889 | recompensa_imaginada_max 0.9884 | entropia 1.0815 | retorno -0.1546 | 0.49M pasos | 35.4 min
+── Ronda 250 ──
+PPO     Iteración  250 | vs rival de entrenamiento: como p1  86.2% | como p2  86.6% | total  86.4% | 909 partidas (0 empates) | entropia 0.9389 | approx_kl 0.0013 | clipfrac 0.0005 | 2.05M pasos | 36.6 min
+Dreamer Iteración  500 | vs rival de entrenamiento: como p1  12.6% | como p2  11.7% | total  12.1% | 223 partidas (0 empates) | perdida_modelo 2.1025 | acierto_recompensa 0.9243 | recompensa_imaginada_max 0.9901 | entropia 0.9464 | retorno -0.1567 | 0.51M pasos | 36.6 min
+   PPO:
+   [eval it  250] vs aleatorio                | como p1  77.1% | como p2  83.6% | total  80.3% | 335 partidas (0 empates)
+   [eval it  250] vs PPOambosLadosVSRandom    | como p1  49.6% | como p2  48.6% | total  49.1% | 525 partidas (0 empates)
+   Dreamer:
+   [eval it  500] vs aleatorio                | como p1  62.5% | como p2  83.3% | total  71.4% | 14 partidas (0 empates)
+   [eval it  500] vs PPOambosLadosVSRandom    | como p1  20.6% | como p2  22.5% | total  21.6% | 74 partidas (0 empates)
+── Ronda 260 ──
+PPO     Iteración  260 | vs rival de entrenamiento: como p1  88.7% | como p2  85.6% | total  87.3% | 1165 partidas (0 empates) | entropia 0.8084 | approx_kl 0.0009 | clipfrac 0.0000 | 2.13M pasos | 38.2 min
+Dreamer Iteración  520 | vs rival de entrenamiento: como p1  15.0% | como p2   8.1% | total  11.2% | 313 partidas (0 empates) | perdida_modelo 2.3327 | acierto_recompensa 0.9032 | recompensa_imaginada_max 0.9921 | entropia 0.9210 | retorno -0.2160 | 0.53M pasos | 38.2 min
+── Ronda 270 ──
+PPO     Iteración  270 | vs rival de entrenamiento: como p1  82.3% | como p2  79.4% | total  80.9% | 1222 partidas (0 empates) | entropia 0.9201 | approx_kl 0.0009 | clipfrac 0.0015 | 2.21M pasos | 39.6 min
+Dreamer Iteración  540 | vs rival de entrenamiento: como p1  20.4% | como p2  17.0% | total  18.5% | 313 partidas (0 empates) | perdida_modelo 2.0557 | acierto_recompensa 0.8986 | recompensa_imaginada_max 0.9926 | entropia 0.9507 | retorno -0.2413 | 0.55M pasos | 39.6 min
+   PPO:
+   [eval it  275] vs aleatorio                | como p1  78.7% | como p2  77.6% | total  78.1% | 366 partidas (0 empates)
+   [eval it  275] vs PPOambosLadosVSRandom    | como p1  57.7% | como p2  54.6% | total  56.1% | 522 partidas (0 empates)
+   Dreamer:
+   [eval it  550] vs aleatorio                | como p1  62.5% | como p2  50.0% | total  56.2% | 16 partidas (0 empates)
+   [eval it  550] vs PPOambosLadosVSRandom    | como p1  30.8% | como p2  43.9% | total  37.5% | 160 partidas (0 empates)
+── Ronda 280 ──
+PPO     Iteración  280 | vs rival de entrenamiento: como p1  49.1% | como p2  58.3% | total  53.5% | 652 partidas (0 empates) | entropia 1.0347 | approx_kl 0.0017 | clipfrac 0.0039 | 2.29M pasos | 41.2 min
+Dreamer Iteración  560 | vs rival de entrenamiento: como p1  55.1% | como p2  49.5% | total  52.1% | 169 partidas (0 empates) | perdida_modelo 1.9506 | acierto_recompensa 0.7839 | recompensa_imaginada_max 0.9932 | entropia 0.9653 | retorno -0.2861 | 0.57M pasos | 41.2 min
+── Ronda 290 ──
+PPO     Iteración  290 | vs rival de entrenamiento: como p1  83.2% | como p2  83.8% | total  83.5% | 701 partidas (0 empates) | entropia 1.4046 | approx_kl 0.0035 | clipfrac 0.0112 | 2.38M pasos | 42.5 min
+Dreamer Iteración  580 | vs rival de entrenamiento: como p1  17.2% | como p2  14.9% | total  16.1% | 174 partidas (0 empates) | perdida_modelo 2.0937 | acierto_recompensa 0.7998 | recompensa_imaginada_max 0.9939 | entropia 0.5791 | retorno -0.1777 | 0.59M pasos | 42.5 min
+── Ronda 300 ──
+PPO     Iteración  300 | vs rival de entrenamiento: como p1  87.5% | como p2  86.5% | total  87.0% | 1331 partidas (0 empates) | entropia 1.1408 | approx_kl 0.0006 | clipfrac 0.0000 | 2.46M pasos | 43.9 min
+Dreamer Iteración  600 | vs rival de entrenamiento: como p1  11.5% | como p2  10.8% | total  11.1% | 343 partidas (0 empates) | perdida_modelo 2.1083 | acierto_recompensa 0.8618 | recompensa_imaginada_max 0.9933 | entropia 0.7077 | retorno -0.2360 | 0.61M pasos | 43.9 min
+   PPO:
+   [eval it  300] vs aleatorio                | como p1  78.5% | como p2  69.4% | total  74.2% | 391 partidas (0 empates)
+   [eval it  300] vs PPOambosLadosVSRandom    | como p1  57.3% | como p2  59.1% | total  58.2% | 605 partidas (0 empates)
+   Dreamer:
+   [eval it  600] vs aleatorio                | como p1  50.0% | como p2  50.0% | total  50.0% | 16 partidas (0 empates)
+   [eval it  600] vs PPOambosLadosVSRandom    | como p1  21.9% | como p2  23.9% | total  22.9% | 271 partidas (0 empates)
+── Ronda 310 ──
+PPO     Iteración  310 | vs rival de entrenamiento: como p1  51.0% | como p2  51.2% | total  51.0% | 1434 partidas (0 empates) | entropia 1.4307 | approx_kl 0.0039 | clipfrac 0.0430 | 2.54M pasos | 45.5 min
+Dreamer Iteración  620 | vs rival de entrenamiento: como p1  47.6% | como p2  46.6% | total  47.1% | 374 partidas (0 empates) | perdida_modelo 2.0483 | acierto_recompensa 0.8842 | recompensa_imaginada_max 0.9942 | entropia 0.7689 | retorno -0.1289 | 0.63M pasos | 45.5 min
+── Ronda 320 ──
+PPO     Iteración  320 | vs rival de entrenamiento: como p1  41.8% | como p2  38.8% | total  40.6% | 1110 partidas (1 empates) | entropia 1.7732 | approx_kl 0.0019 | clipfrac 0.0000 | 2.62M pasos | 46.8 min
+Dreamer Iteración  640 | vs rival de entrenamiento: como p1  72.4% | como p2  55.2% | total  61.5% | 270 partidas (0 empates) | perdida_modelo 2.0607 | acierto_recompensa 0.8124 | recompensa_imaginada_max 0.9943 | entropia 0.7304 | retorno -0.1163 | 0.66M pasos | 46.8 min
+   PPO:
+   [eval it  325] vs aleatorio                | como p1  68.7% | como p2  72.4% | total  70.1% | 221 partidas (0 empates)
+   [eval it  325] vs PPOambosLadosVSRandom    | como p1  36.3% | como p2  41.1% | total  38.5% | 423 partidas (0 empates)
+   Dreamer:
+   [eval it  650] vs aleatorio                | como p1  83.3% | como p2  55.6% | total  66.7% | 30 partidas (0 empates)
+   [eval it  650] vs PPOambosLadosVSRandom    | como p1  48.8% | como p2  57.6% | total  53.5% | 359 partidas (0 empates)
+── Ronda 330 ──
+PPO     Iteración  330 | vs rival de entrenamiento: como p1  50.0% | como p2  47.8% | total  49.2% | 717 partidas (4 empates) | entropia 1.6967 | approx_kl 0.0007 | clipfrac 0.0000 | 2.70M pasos | 48.3 min
+Dreamer Iteración  660 | vs rival de entrenamiento: como p1  48.6% | como p2  45.2% | total  46.5% | 198 partidas (0 empates) | perdida_modelo 2.1764 | acierto_recompensa 0.7644 | recompensa_imaginada_max 0.9927 | entropia 0.8995 | retorno -0.0760 | 0.68M pasos | 48.3 min
+── Ronda 340 ──
+PPO     Iteración  340 | vs rival de entrenamiento: como p1  41.5% | como p2  50.0% | total  45.7% | 508 partidas (2 empates) | entropia 1.7057 | approx_kl 0.0017 | clipfrac 0.0000 | 2.79M pasos | 49.6 min
+Dreamer Iteración  680 | vs rival de entrenamiento: como p1  47.5% | como p2  61.9% | total  54.9% | 124 partidas (2 empates) | perdida_modelo 2.0219 | acierto_recompensa 0.7497 | recompensa_imaginada_max 0.9929 | entropia 0.9582 | retorno -0.0608 | 0.70M pasos | 49.6 min
+── Ronda 350 ──
+PPO     Iteración  350 | vs rival de entrenamiento: como p1  48.9% | como p2  51.5% | total  50.3% | 514 partidas (3 empates) | entropia 1.7648 | approx_kl 0.0018 | clipfrac 0.0146 | 2.87M pasos | 50.9 min
+Dreamer Iteración  700 | vs rival de entrenamiento: como p1  49.2% | como p2  52.0% | total  50.4% | 115 partidas (0 empates) | perdida_modelo 2.0029 | acierto_recompensa 0.6835 | recompensa_imaginada_max 0.9903 | entropia 0.8894 | retorno -0.0184 | 0.72M pasos | 50.9 min
+   PPO:
+   [eval it  350] vs aleatorio                | como p1  62.4% | como p2  60.7% | total  61.6% | 255 partidas (0 empates)
+   [eval it  350] vs PPOambosLadosVSRandom    | como p1  35.9% | como p2  33.5% | total  34.7% | 470 partidas (0 empates)
+   Dreamer:
+   [eval it  700] vs aleatorio                | como p1  60.0% | como p2  75.0% | total  65.2% | 23 partidas (0 empates)
+   [eval it  700] vs PPOambosLadosVSRandom    | como p1  29.4% | como p2  53.7% | total  41.0% | 312 partidas (0 empates)
+── Ronda 360 ──
+PPO     Iteración  360 | vs rival de entrenamiento: como p1  50.1% | como p2  53.0% | total  51.7% | 866 partidas (5 empates) | entropia 1.7317 | approx_kl 0.0065 | clipfrac 0.0640 | 2.95M pasos | 52.5 min
+Dreamer Iteración  720 | vs rival de entrenamiento: como p1  51.8% | como p2  59.8% | total  55.9% | 222 partidas (0 empates) | perdida_modelo 1.8979 | acierto_recompensa 0.5664 | recompensa_imaginada_max 0.9937 | entropia 1.0042 | retorno 0.0247 | 0.74M pasos | 52.5 min
+── Ronda 370 ──
+PPO     Iteración  370 | vs rival de entrenamiento: como p1  53.9% | como p2  57.7% | total  56.0% | 1673 partidas (1 empates) | entropia 1.6129 | approx_kl 0.0041 | clipfrac 0.0259 | 3.03M pasos | 53.8 min
+Dreamer Iteración  740 | vs rival de entrenamiento: como p1  40.1% | como p2  42.6% | total  41.3% | 409 partidas (0 empates) | perdida_modelo 2.1597 | acierto_recompensa 0.8033 | recompensa_imaginada_max 0.9936 | entropia 0.9002 | retorno 0.0407 | 0.76M pasos | 53.8 min
+   PPO:
+   [eval it  375] vs aleatorio                | como p1  68.1% | como p2  69.0% | total  68.6% | 331 partidas (0 empates)
+   [eval it  375] vs PPOambosLadosVSRandom    | como p1  46.5% | como p2  45.7% | total  46.1% | 542 partidas (0 empates)
+   Dreamer:
+   [eval it  750] vs aleatorio                | como p1  56.9% | como p2  64.2% | total  60.4% | 326 partidas (0 empates)
+   [eval it  750] vs PPOambosLadosVSRandom    | como p1  47.1% | como p2  39.9% | total  43.5% | 531 partidas (0 empates)
+── Ronda 380 ──
+PPO     Iteración  380 | vs rival de entrenamiento: como p1  62.0% | como p2  64.0% | total  63.0% | 2440 partidas (0 empates) | entropia 1.5375 | approx_kl 0.0016 | clipfrac 0.0005 | 3.11M pasos | 55.4 min
+Dreamer Iteración  760 | vs rival de entrenamiento: como p1  36.0% | como p2  42.7% | total  39.2% | 627 partidas (0 empates) | perdida_modelo 2.0658 | acierto_recompensa 0.8157 | recompensa_imaginada_max 0.9951 | entropia 0.8197 | retorno 0.0860 | 0.78M pasos | 55.4 min
+── Ronda 390 ──
+PPO     Iteración  390 | vs rival de entrenamiento: como p1  55.7% | como p2  59.0% | total  57.4% | 2452 partidas (0 empates) | entropia 1.4503 | approx_kl 0.0027 | clipfrac 0.0210 | 3.19M pasos | 56.8 min
+Dreamer Iteración  780 | vs rival de entrenamiento: como p1  39.1% | como p2  48.6% | total  43.6% | 617 partidas (0 empates) | perdida_modelo 2.1880 | acierto_recompensa 0.6996 | recompensa_imaginada_max 0.9922 | entropia 0.8970 | retorno 0.1226 | 0.80M pasos | 56.8 min
+── Ronda 400 ──
+PPO     Iteración  400 | vs rival de entrenamiento: como p1  48.9% | como p2  49.9% | total  49.4% | 2286 partidas (0 empates) | entropia 1.2900 | approx_kl 0.0009 | clipfrac 0.0000 | 3.28M pasos | 58.1 min
+Dreamer Iteración  800 | vs rival de entrenamiento: como p1  50.5% | como p2  49.4% | total  50.0% | 570 partidas (0 empates) | perdida_modelo 2.2016 | acierto_recompensa 0.6869 | recompensa_imaginada_max 0.9887 | entropia 0.8873 | retorno 0.1739 | 0.82M pasos | 58.1 min
+   PPO:
+   [eval it  400] vs aleatorio                | como p1  66.8% | como p2  66.7% | total  66.8% | 382 partidas (0 empates)
+   [eval it  400] vs PPOambosLadosVSRandom    | como p1  45.0% | como p2  40.5% | total  42.8% | 617 partidas (0 empates)
+   Dreamer:
+   [eval it  800] vs aleatorio                | como p1  76.2% | como p2  79.9% | total  77.8% | 316 partidas (0 empates)
+   [eval it  800] vs PPOambosLadosVSRandom    | como p1  64.5% | como p2  62.3% | total  63.4% | 506 partidas (0 empates)
+── Ronda 410 ──
+PPO     Iteración  410 | vs rival de entrenamiento: como p1  39.8% | como p2  43.4% | total  41.7% | 2116 partidas (1 empates) | entropia 1.4350 | approx_kl 0.0024 | clipfrac 0.0049 | 3.36M pasos | 59.6 min
+Dreamer Iteración  820 | vs rival de entrenamiento: como p1  55.4% | como p2  61.4% | total  58.2% | 522 partidas (0 empates) | perdida_modelo 2.1233 | acierto_recompensa 0.7274 | recompensa_imaginada_max 0.9938 | entropia 0.8970 | retorno 0.2186 | 0.84M pasos | 59.6 min
+── Ronda 420 ──
+PPO     Iteración  420 | vs rival de entrenamiento: como p1  39.5% | como p2  41.6% | total  40.7% | 2028 partidas (1 empates) | entropia 1.3761 | approx_kl 0.0032 | clipfrac 0.0371 | 3.44M pasos | 60.5 min
+Dreamer Iteración  840 | vs rival de entrenamiento: como p1  58.3% | como p2  63.0% | total  60.6% | 502 partidas (0 empates) | perdida_modelo 2.1476 | acierto_recompensa 0.6528 | recompensa_imaginada_max 0.9928 | entropia 0.8041 | retorno 0.2488 | 0.86M pasos | 60.5 min
+   PPO:
+   [eval it  425] vs aleatorio                | como p1  62.4% | como p2  60.3% | total  61.3% | 424 partidas (0 empates)
+   [eval it  425] vs PPOambosLadosVSRandom    | como p1  28.1% | como p2  30.2% | total  29.2% | 617 partidas (0 empates)
+   Dreamer:
+   [eval it  850] vs aleatorio                | como p1  84.2% | como p2  79.0% | total  81.9% | 278 partidas (1 empates)
+   [eval it  850] vs PPOambosLadosVSRandom    | como p1  68.6% | como p2  76.2% | total  72.3% | 512 partidas (0 empates)
+── Ronda 430 ──
+PPO     Iteración  430 | vs rival de entrenamiento: como p1  41.1% | como p2  46.1% | total  43.7% | 2239 partidas (1 empates) | entropia 1.3208 | approx_kl 0.0017 | clipfrac 0.0015 | 3.52M pasos | 61.6 min
+Dreamer Iteración  860 | vs rival de entrenamiento: como p1  44.1% | como p2  61.5% | total  52.6% | 551 partidas (0 empates) | perdida_modelo 2.3168 | acierto_recompensa 0.8355 | recompensa_imaginada_max 0.9954 | entropia 0.7685 | retorno 0.2484 | 0.88M pasos | 61.6 min
+── Ronda 440 ──
+PPO     Iteración  440 | vs rival de entrenamiento: como p1  41.0% | como p2  44.3% | total  42.6% | 2116 partidas (1 empates) | entropia 1.1401 | approx_kl 0.0045 | clipfrac 0.0376 | 3.60M pasos | 62.5 min
+Dreamer Iteración  880 | vs rival de entrenamiento: como p1  57.8% | como p2  56.9% | total  57.4% | 563 partidas (0 empates) | perdida_modelo 2.1896 | acierto_recompensa 0.7648 | recompensa_imaginada_max 0.9952 | entropia 0.7560 | retorno 0.3108 | 0.90M pasos | 62.5 min
+── Ronda 450 ──
+PPO     Iteración  450 | vs rival de entrenamiento: como p1  40.7% | como p2  40.8% | total  40.8% | 2233 partidas (0 empates) | entropia 1.1747 | approx_kl 0.0023 | clipfrac 0.0142 | 3.69M pasos | 63.4 min
+Dreamer Iteración  900 | vs rival de entrenamiento: como p1  62.0% | como p2  68.5% | total  65.2% | 566 partidas (0 empates) | perdida_modelo 2.0826 | acierto_recompensa 0.7247 | recompensa_imaginada_max 0.9960 | entropia 0.7109 | retorno 0.3226 | 0.92M pasos | 63.4 min
+   PPO:
+   [eval it  450] vs aleatorio                | como p1  57.8% | como p2  56.6% | total  57.2% | 493 partidas (0 empates)
+   [eval it  450] vs PPOambosLadosVSRandom    | como p1  18.3% | como p2  18.2% | total  18.2% | 691 partidas (0 empates)
+   Dreamer:
+   [eval it  900] vs aleatorio                | como p1  81.4% | como p2  77.5% | total  79.6% | 187 partidas (1 empates)
+   [eval it  900] vs PPOambosLadosVSRandom    | como p1  76.8% | como p2  87.1% | total  81.9% | 509 partidas (0 empates)
+── Ronda 460 ──
+PPO     Iteración  460 | vs rival de entrenamiento: como p1  40.3% | como p2  40.9% | total  40.6% | 2334 partidas (0 empates) | entropia 1.1110 | approx_kl 0.0048 | clipfrac 0.0664 | 3.77M pasos | 64.4 min
+Dreamer Iteración  920 | vs rival de entrenamiento: como p1  57.3% | como p2  62.3% | total  59.9% | 593 partidas (0 empates) | perdida_modelo 2.1998 | acierto_recompensa 0.8198 | recompensa_imaginada_max 0.9931 | entropia 0.7339 | retorno 0.3395 | 0.94M pasos | 64.4 min
+── Ronda 470 ──
+PPO     Iteración  470 | vs rival de entrenamiento: como p1  44.7% | como p2  46.9% | total  45.8% | 2293 partidas (0 empates) | entropia 1.0157 | approx_kl 0.0023 | clipfrac 0.0244 | 3.85M pasos | 65.4 min
+Dreamer Iteración  940 | vs rival de entrenamiento: como p1  59.1% | como p2  55.0% | total  57.0% | 581 partidas (0 empates) | perdida_modelo 2.2363 | acierto_recompensa 0.8226 | recompensa_imaginada_max 0.9894 | entropia 0.7425 | retorno 0.3025 | 0.96M pasos | 65.4 min
+   PPO:
+   [eval it  475] vs aleatorio                | como p1  34.6% | como p2  30.0% | total  32.3% | 589 partidas (0 empates)
+   [eval it  475] vs PPOambosLadosVSRandom    | como p1   8.2% | como p2   8.3% | total   8.2% | 926 partidas (0 empates)
+   Dreamer:
+   [eval it  950] vs aleatorio                | como p1  87.4% | como p2  92.1% | total  90.3% | 239 partidas (1 empates)
+   [eval it  950] vs PPOambosLadosVSRandom    | como p1  88.0% | como p2  87.4% | total  87.7% | 487 partidas (0 empates)
+── Ronda 480 ──
+PPO     Iteración  480 | vs rival de entrenamiento: como p1  54.7% | como p2  57.0% | total  55.8% | 1986 partidas (0 empates) | entropia 0.9540 | approx_kl 0.0020 | clipfrac 0.0264 | 3.93M pasos | 66.4 min
+Dreamer Iteración  960 | vs rival de entrenamiento: como p1  43.1% | como p2  44.0% | total  43.5% | 496 partidas (0 empates) | perdida_modelo 2.0298 | acierto_recompensa 0.7659 | recompensa_imaginada_max 0.9938 | entropia 0.6505 | retorno 0.3518 | 0.98M pasos | 66.4 min
+── Ronda 490 ──
+PPO     Iteración  490 | vs rival de entrenamiento: como p1  41.7% | como p2  52.1% | total  46.8% | 1826 partidas (0 empates) | entropia 1.0022 | approx_kl 0.0020 | clipfrac 0.0273 | 4.01M pasos | 67.4 min
+Dreamer Iteración  980 | vs rival de entrenamiento: como p1  55.4% | como p2  54.7% | total  55.0% | 436 partidas (0 empates) | perdida_modelo 2.2603 | acierto_recompensa 0.8696 | recompensa_imaginada_max 0.9945 | entropia 0.5799 | retorno 0.2702 | 1.00M pasos | 67.4 min
+── Ronda 500 ──
+PPO     Iteración  500 | vs rival de entrenamiento: como p1  24.3% | como p2  23.0% | total  23.7% | 2057 partidas (0 empates) | entropia 0.9433 | approx_kl 0.0031 | clipfrac 0.0195 | 4.10M pasos | 68.3 min
+Dreamer Iteración 1000 | vs rival de entrenamiento: como p1  77.9% | como p2  76.9% | total  77.4% | 518 partidas (0 empates) | perdida_modelo 2.2459 | acierto_recompensa 0.8107 | recompensa_imaginada_max 0.9927 | entropia 0.4863 | retorno 0.3287 | 1.02M pasos | 68.3 min
+   PPO:
+   [eval it  500] vs aleatorio                | como p1  31.3% | como p2  30.0% | total  30.6% | 571 partidas (0 empates)
+   [eval it  500] vs PPOambosLadosVSRandom    | como p1   3.6% | como p2   3.2% | total   3.4% | 1007 partidas (0 empates)
+   Dreamer:
+   [eval it 1000] vs aleatorio                | como p1  85.3% | como p2  91.0% | total  88.5% | 296 partidas (0 empates)
+   [eval it 1000] vs PPOambosLadosVSRandom    | como p1  88.0% | como p2  89.7% | total  88.8% | 536 partidas (0 empates)
+Modelo guardado en agentes_entrenados/ppo_vs_dreamer_s3.pt
+Modelo guardado en agentes_entrenados/dreamer_vs_ppo_s3.pt
+Terminated footsies server process (PID: 29564).
+Terminated footsies server process (PID: 29641).
+Terminated footsies server process (PID: 29704).

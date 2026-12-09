@@ -1,0 +1,375 @@
+nohup: ignoring input
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '41229']
+Launched headless footsies binary on port 41229.
+
+9 jugadores, 36 enfrentamientos de 2048 pasos.
+
+[ 1/36] ppo_vs_aleatorio_s1        vs ppo_selfplay_s1             54.3%  (0.1 min)
+[ 2/36] ppo_vs_aleatorio_s1        vs ppo_liga_s1                 59.0%  (0.3 min)
+[ 3/36] ppo_vs_aleatorio_s1        vs ppo_vs_dreamer_s1           52.9%  (0.4 min)
+[ 4/36] ppo_vs_aleatorio_s1        vs dreamer_vs_aleatorio_s1     27.7%  (0.6 min)
+[ 5/36] ppo_vs_aleatorio_s1        vs dreamer_selfplay_s1         19.1%  (0.8 min)
+[ 6/36] ppo_vs_aleatorio_s1        vs dreamer_liga_s1             17.2%  (1.0 min)
+[ 7/36] ppo_vs_aleatorio_s1        vs dreamer_vs_ppo_s1           74.0%  (1.2 min)
+[ 8/36] ppo_vs_aleatorio_s1        vs aleatorio                   77.6%  (1.3 min)
+[ 9/36] ppo_selfplay_s1            vs ppo_liga_s1                 27.4%  (1.4 min)
+[10/36] ppo_selfplay_s1            vs ppo_vs_dreamer_s1           44.8%  (1.6 min)
+[11/36] ppo_selfplay_s1            vs dreamer_vs_aleatorio_s1     45.2%  (1.8 min)
+[12/36] ppo_selfplay_s1            vs dreamer_selfplay_s1         52.8%  (2.0 min)
+[13/36] ppo_selfplay_s1            vs dreamer_liga_s1             49.0%  (2.2 min)
+[14/36] ppo_selfplay_s1            vs dreamer_vs_ppo_s1           67.8%  (2.4 min)
+[15/36] ppo_selfplay_s1            vs aleatorio                   63.8%  (2.5 min)
+[16/36] ppo_liga_s1                vs ppo_vs_dreamer_s1           58.6%  (2.6 min)
+[17/36] ppo_liga_s1                vs dreamer_vs_aleatorio_s1     37.9%  (2.8 min)
+[18/36] ppo_liga_s1                vs dreamer_selfplay_s1         47.8%  (3.0 min)
+[19/36] ppo_liga_s1                vs dreamer_liga_s1             44.5%  (3.2 min)
+[20/36] ppo_liga_s1                vs dreamer_vs_ppo_s1           55.5%  (3.3 min)
+[21/36] ppo_liga_s1                vs aleatorio                   58.9%  (3.4 min)
+[22/36] ppo_vs_dreamer_s1          vs dreamer_vs_aleatorio_s1     61.1%  (3.7 min)
+[23/36] ppo_vs_dreamer_s1          vs dreamer_selfplay_s1         72.4%  (3.9 min)
+[24/36] ppo_vs_dreamer_s1          vs dreamer_liga_s1             72.4%  (4.1 min)
+[25/36] ppo_vs_dreamer_s1          vs dreamer_vs_ppo_s1           87.1%  (4.2 min)
+[26/36] ppo_vs_dreamer_s1          vs aleatorio                   73.9%  (4.4 min)
+[27/36] dreamer_vs_aleatorio_s1    vs dreamer_selfplay_s1          3.2%  (4.6 min)
+[28/36] dreamer_vs_aleatorio_s1    vs dreamer_liga_s1              4.1%  (4.8 min)
+[29/36] dreamer_vs_aleatorio_s1    vs dreamer_vs_ppo_s1           89.1%  (5.1 min)
+[30/36] dreamer_vs_aleatorio_s1    vs aleatorio                   82.1%  (5.3 min)
+[31/36] dreamer_selfplay_s1        vs dreamer_liga_s1             60.2%  (5.5 min)
+[32/36] dreamer_selfplay_s1        vs dreamer_vs_ppo_s1           75.5%  (5.7 min)
+[33/36] dreamer_selfplay_s1        vs aleatorio                   77.2%  (5.9 min)
+[34/36] dreamer_liga_s1            vs dreamer_vs_ppo_s1           85.0%  (6.1 min)
+[35/36] dreamer_liga_s1            vs aleatorio                   80.8%  (6.3 min)
+[36/36] dreamer_vs_ppo_s1          vs aleatorio                   43.8%  (6.5 min)
+Terminated footsies server process (PID: 50403).
+
+Resultados guardados en resultados/torneo_s1.csv
+
+% de victorias de la fila contra la columna (columnas numeradas como las filas)
+                                1        2        3        4        5        6        7        8        9
+ 1. ppo_vs_dreamer              —    72.4%    72.4%    55.2%    41.4%    61.1%    47.1%    73.9%    87.1%
+ 2. dreamer_liga            27.6%        —    39.8%    51.0%    55.5%    95.9%    82.8%    80.8%    85.0%
+ 3. dreamer_selfplay        27.6%    60.2%        —    47.2%    52.2%    96.8%    80.9%    77.2%    75.5%
+ 4. ppo_selfplay            44.8%    49.0%    52.8%        —    27.4%    45.2%    45.7%    63.8%    67.8%
+ 5. ppo_liga                58.6%    44.5%    47.8%    72.6%        —    37.9%    41.0%    58.9%    55.5%
+ 6. dreamer_vs_aleatorio    38.9%     4.1%     3.2%    54.8%    62.1%        —    72.3%    82.1%    89.1%
+ 7. ppo_vs_aleatorio        52.9%    17.2%    19.1%    54.3%    59.0%    27.7%        —    77.6%    74.0%
+ 8. aleatorio               26.1%    19.2%    22.8%    36.2%    41.1%    17.9%    22.4%        —    56.2%
+ 9. dreamer_vs_ppo          12.9%    15.0%    24.5%    32.2%    44.5%    10.9%    26.0%    43.8%        —
+
+Ranking                           rating   promedio vs agentes
+ 1. ppo_vs_dreamer                  +317                 62.4%
+ 2. dreamer_liga                    +304                 62.5%
+ 3. dreamer_selfplay                +296                 62.9%
+ 4. ppo_selfplay                    +192                 47.5%
+ 5. ppo_liga                        +164                 51.2%
+ 6. dreamer_vs_aleatorio            +145                 46.3%
+ 7. ppo_vs_aleatorio                +113                 43.5%
+ 8. aleatorio                         +0                     —
+ 9. dreamer_vs_ppo                   -29                 23.7%
+
+rating: tipo Elo (aleatorio = 0). promedio vs agentes: % de victorias promedio contra los demás modelos (sin contar al aleatorio).
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '34361']
+Launched headless footsies binary on port 34361.
+
+9 jugadores, 36 enfrentamientos de 2048 pasos.
+
+[ 1/36] ppo_vs_aleatorio_s2        vs ppo_selfplay_s2             55.1%  (0.1 min)
+[ 2/36] ppo_vs_aleatorio_s2        vs ppo_liga_s2                 41.6%  (0.3 min)
+[ 3/36] ppo_vs_aleatorio_s2        vs ppo_vs_dreamer_s2           23.6%  (0.4 min)
+[ 4/36] ppo_vs_aleatorio_s2        vs dreamer_vs_aleatorio_s2     33.6%  (0.6 min)
+[ 5/36] ppo_vs_aleatorio_s2        vs dreamer_selfplay_s2         23.6%  (0.8 min)
+[ 6/36] ppo_vs_aleatorio_s2        vs dreamer_liga_s2             17.3%  (1.0 min)
+[ 7/36] ppo_vs_aleatorio_s2        vs dreamer_vs_ppo_s2           44.4%  (1.2 min)
+[ 8/36] ppo_vs_aleatorio_s2        vs aleatorio                   86.2%  (1.3 min)
+[ 9/36] ppo_selfplay_s2            vs ppo_liga_s2                 63.5%  (1.4 min)
+[10/36] ppo_selfplay_s2            vs ppo_vs_dreamer_s2            0.0%  (1.5 min)
+[11/36] ppo_selfplay_s2            vs dreamer_vs_aleatorio_s2     28.8%  (1.7 min)
+[12/36] ppo_selfplay_s2            vs dreamer_selfplay_s2         43.3%  (1.9 min)
+[13/36] ppo_selfplay_s2            vs dreamer_liga_s2             41.8%  (2.0 min)
+[14/36] ppo_selfplay_s2            vs dreamer_vs_ppo_s2           62.6%  (2.2 min)
+[15/36] ppo_selfplay_s2            vs aleatorio                   64.2%  (2.3 min)
+[16/36] ppo_liga_s2                vs ppo_vs_dreamer_s2           30.8%  (2.4 min)
+[17/36] ppo_liga_s2                vs dreamer_vs_aleatorio_s2     56.2%  (2.6 min)
+[18/36] ppo_liga_s2                vs dreamer_selfplay_s2         56.3%  (2.8 min)
+[19/36] ppo_liga_s2                vs dreamer_liga_s2             60.1%  (3.0 min)
+[20/36] ppo_liga_s2                vs dreamer_vs_ppo_s2           61.7%  (3.2 min)
+[21/36] ppo_liga_s2                vs aleatorio                   80.3%  (3.3 min)
+[22/36] ppo_vs_dreamer_s2          vs dreamer_vs_aleatorio_s2     77.4%  (3.5 min)
+[23/36] ppo_vs_dreamer_s2          vs dreamer_selfplay_s2         82.4%  (3.6 min)
+[24/36] ppo_vs_dreamer_s2          vs dreamer_liga_s2             63.2%  (3.8 min)
+[25/36] ppo_vs_dreamer_s2          vs dreamer_vs_ppo_s2           82.2%  (4.0 min)
+[26/36] ppo_vs_dreamer_s2          vs aleatorio                   69.1%  (4.1 min)
+[27/36] dreamer_vs_aleatorio_s2    vs dreamer_selfplay_s2         18.0%  (4.3 min)
+[28/36] dreamer_vs_aleatorio_s2    vs dreamer_liga_s2             11.7%  (4.6 min)
+[29/36] dreamer_vs_aleatorio_s2    vs dreamer_vs_ppo_s2           58.5%  (4.8 min)
+[30/36] dreamer_vs_aleatorio_s2    vs aleatorio                   79.9%  (5.0 min)
+[31/36] dreamer_selfplay_s2        vs dreamer_liga_s2             61.7%  (5.2 min)
+[32/36] dreamer_selfplay_s2        vs dreamer_vs_ppo_s2           58.1%  (5.5 min)
+[33/36] dreamer_selfplay_s2        vs aleatorio                   78.4%  (5.6 min)
+[34/36] dreamer_liga_s2            vs dreamer_vs_ppo_s2           54.4%  (5.9 min)
+[35/36] dreamer_liga_s2            vs aleatorio                   81.6%  (6.1 min)
+[36/36] dreamer_vs_ppo_s2          vs aleatorio                   69.8%  (6.2 min)
+Terminated footsies server process (PID: 50611).
+
+Resultados guardados en resultados/torneo_s2.csv
+
+% de victorias de la fila contra la columna (columnas numeradas como las filas)
+                                1        2        3        4        5        6        7        8        9
+ 1. ppo_vs_dreamer              —    82.4%    63.2%    69.2%    82.2%     nan%    77.4%    76.4%    69.1%
+ 2. dreamer_selfplay        17.6%        —    61.7%    43.7%    58.1%    56.7%    82.0%    76.4%    78.4%
+ 3. dreamer_liga            36.8%    38.3%        —    39.9%    54.4%    58.2%    88.3%    82.7%    81.6%
+ 4. ppo_liga                30.8%    56.3%    60.1%        —    61.7%    36.5%    56.2%    58.4%    80.3%
+ 5. dreamer_vs_ppo          17.8%    41.9%    45.6%    38.3%        —    37.4%    41.5%    55.6%    69.8%
+ 6. ppo_selfplay             nan%    43.3%    41.8%    63.5%    62.6%        —    28.8%    44.9%    64.2%
+ 7. dreamer_vs_aleatorio    22.6%    18.0%    11.7%    43.8%    58.5%    71.2%        —    66.4%    79.9%
+ 8. ppo_vs_aleatorio        23.6%    23.6%    17.3%    41.6%    44.4%    55.1%    33.6%        —    86.2%
+ 9. aleatorio               30.9%    21.6%    18.4%    19.7%    30.2%    35.8%    20.1%    13.8%        —
+
+Ranking                           rating   promedio vs agentes
+ 1. ppo_vs_dreamer                  +441                 75.1%
+ 2. dreamer_selfplay                +326                 56.6%
+ 3. dreamer_liga                    +317                 56.9%
+ 4. ppo_liga                        +295                 51.4%
+ 5. dreamer_vs_ppo                  +202                 39.7%
+ 6. ppo_selfplay                    +187                 47.5%
+ 7. dreamer_vs_aleatorio            +186                 41.8%
+ 8. ppo_vs_aleatorio                +143                 34.2%
+ 9. aleatorio                         +0                     —
+
+rating: tipo Elo (aleatorio = 0). promedio vs agentes: % de victorias promedio contra los demás modelos (sin contar al aleatorio).
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '32837']
+Launched headless footsies binary on port 32837.
+
+9 jugadores, 36 enfrentamientos de 2048 pasos.
+
+[ 1/36] ppo_vs_aleatorio_s3        vs ppo_selfplay_s3             56.9%  (0.1 min)
+[ 2/36] ppo_vs_aleatorio_s3        vs ppo_liga_s3                 37.6%  (0.3 min)
+[ 3/36] ppo_vs_aleatorio_s3        vs ppo_vs_dreamer_s3           95.2%  (0.4 min)
+[ 4/36] ppo_vs_aleatorio_s3        vs dreamer_vs_aleatorio_s3     25.1%  (0.6 min)
+[ 5/36] ppo_vs_aleatorio_s3        vs dreamer_selfplay_s3         49.3%  (0.8 min)
+[ 6/36] ppo_vs_aleatorio_s3        vs dreamer_liga_s3             14.1%  (1.0 min)
+[ 7/36] ppo_vs_aleatorio_s3        vs dreamer_vs_ppo_s3           10.7%  (1.2 min)
+[ 8/36] ppo_vs_aleatorio_s3        vs aleatorio                   84.4%  (1.3 min)
+[ 9/36] ppo_selfplay_s3            vs ppo_liga_s3                 38.3%  (1.4 min)
+[10/36] ppo_selfplay_s3            vs ppo_vs_dreamer_s3           86.2%  (1.6 min)
+[11/36] ppo_selfplay_s3            vs dreamer_vs_aleatorio_s3     44.1%  (1.7 min)
+[12/36] ppo_selfplay_s3            vs dreamer_selfplay_s3         46.3%  (1.9 min)
+[13/36] ppo_selfplay_s3            vs dreamer_liga_s3             41.9%  (2.1 min)
+[14/36] ppo_selfplay_s3            vs dreamer_vs_ppo_s3           68.5%  (2.3 min)
+[15/36] ppo_selfplay_s3            vs aleatorio                   64.6%  (2.4 min)
+[16/36] ppo_liga_s3                vs ppo_vs_dreamer_s3           66.0%  (2.5 min)
+[17/36] ppo_liga_s3                vs dreamer_vs_aleatorio_s3     45.8%  (2.7 min)
+[18/36] ppo_liga_s3                vs dreamer_selfplay_s3         58.7%  (2.9 min)
+[19/36] ppo_liga_s3                vs dreamer_liga_s3             82.3%  (3.1 min)
+[20/36] ppo_liga_s3                vs dreamer_vs_ppo_s3           52.1%  (3.3 min)
+[21/36] ppo_liga_s3                vs aleatorio                   77.1%  (3.4 min)
+[22/36] ppo_vs_dreamer_s3          vs dreamer_vs_aleatorio_s3      9.1%  (3.6 min)
+[23/36] ppo_vs_dreamer_s3          vs dreamer_selfplay_s3         75.4%  (3.8 min)
+[24/36] ppo_vs_dreamer_s3          vs dreamer_liga_s3             18.1%  (4.0 min)
+[25/36] ppo_vs_dreamer_s3          vs dreamer_vs_ppo_s3           13.7%  (4.2 min)
+[26/36] ppo_vs_dreamer_s3          vs aleatorio                   28.6%  (4.4 min)
+[27/36] dreamer_vs_aleatorio_s3    vs dreamer_selfplay_s3         44.3%  (4.6 min)
+[28/36] dreamer_vs_aleatorio_s3    vs dreamer_liga_s3             21.1%  (4.8 min)
+[29/36] dreamer_vs_aleatorio_s3    vs dreamer_vs_ppo_s3            4.0%  (5.1 min)
+[30/36] dreamer_vs_aleatorio_s3    vs aleatorio                   79.4%  (5.3 min)
+[31/36] dreamer_selfplay_s3        vs dreamer_liga_s3             23.9%  (5.5 min)
+[32/36] dreamer_selfplay_s3        vs dreamer_vs_ppo_s3           10.3%  (5.7 min)
+[33/36] dreamer_selfplay_s3        vs aleatorio                   69.1%  (5.9 min)
+[34/36] dreamer_liga_s3            vs dreamer_vs_ppo_s3           41.1%  (6.2 min)
+[35/36] dreamer_liga_s3            vs aleatorio                   83.5%  (6.3 min)
+[36/36] dreamer_vs_ppo_s3          vs aleatorio                   87.0%  (6.5 min)
+Terminated footsies server process (PID: 50763).
+
+Resultados guardados en resultados/torneo_s3.csv
+
+% de victorias de la fila contra la columna (columnas numeradas como las filas)
+                                1        2        3        4        5        6        7        8        9
+ 1. dreamer_vs_ppo              —    58.9%    47.9%    31.5%    96.0%    89.3%    89.7%    87.0%    86.3%
+ 2. dreamer_liga            41.1%        —    17.7%    58.1%    78.9%    85.9%    76.1%    83.5%    81.9%
+ 3. ppo_liga                52.1%    82.3%        —    61.7%    45.8%    62.4%    58.7%    77.1%    66.0%
+ 4. ppo_selfplay            68.5%    41.9%    38.3%        —    44.1%    43.1%    46.3%    64.6%    86.2%
+ 5. dreamer_vs_aleatorio     4.0%    21.1%    54.2%    55.9%        —    74.9%    44.3%    79.4%    90.9%
+ 6. ppo_vs_aleatorio        10.7%    14.1%    37.6%    56.9%    25.1%        —    49.3%    84.4%    95.2%
+ 7. dreamer_selfplay        10.3%    23.9%    41.3%    53.7%    55.7%    50.7%        —    69.1%    24.6%
+ 8. aleatorio               13.0%    16.5%    22.9%    35.4%    20.6%    15.6%    30.9%        —    71.4%
+ 9. ppo_vs_dreamer          13.7%    18.1%    34.0%    13.8%     9.1%     4.8%    75.4%    28.6%        —
+
+Ranking                           rating   promedio vs agentes
+ 1. dreamer_vs_ppo                  +364                 71.4%
+ 2. dreamer_liga                    +281                 62.8%
+ 3. ppo_liga                        +252                 61.3%
+ 4. ppo_selfplay                    +213                 52.6%
+ 5. dreamer_vs_aleatorio            +179                 49.3%
+ 6. ppo_vs_aleatorio                +135                 41.3%
+ 7. dreamer_selfplay                 +81                 37.2%
+ 8. aleatorio                         +0                     —
+ 9. ppo_vs_dreamer                   -29                 24.1%
+
+rating: tipo Elo (aleatorio = 0). promedio vs agentes: % de victorias promedio contra los demás modelos (sin contar al aleatorio).
+
+Combinando 3 torneos: resultados/torneo_s1.csv, resultados/torneo_s2.csv, resultados/torneo_s3.csv
+Matriz: promedio entre torneos. Ranking: promedio ± desviación estándar.
+
+% de victorias de la fila contra la columna (columnas numeradas como las filas)
+                                1        2        3        4        5        6        7        8        9
+ 1. dreamer_liga                —    48.8%    37.7%    51.4%    55.8%    60.2%    87.7%    83.8%    82.0%
+ 2. ppo_vs_dreamer          51.2%        —    48.2%    76.7%    34.5%    61.0%    49.2%    42.8%    57.2%
+ 3. ppo_liga                62.3%    51.8%        —    54.3%    56.9%    56.4%    46.7%    53.9%    72.1%
+ 4. dreamer_selfplay        48.6%    23.3%    45.7%        —    52.5%    47.9%    78.2%    69.3%    74.9%
+ 5. ppo_selfplay            44.2%    65.5%    43.1%    47.5%        —    66.3%    39.4%    44.5%    64.2%
+ 6. dreamer_vs_ppo          39.8%    39.0%    43.6%    52.1%    33.7%        —    49.4%    57.0%    66.9%
+ 7. dreamer_vs_aleatorio    12.3%    50.8%    53.3%    21.8%    60.6%    50.6%        —    71.2%    80.5%
+ 8. ppo_vs_aleatorio        16.2%    57.2%    46.1%    30.7%    55.5%    43.0%    28.8%        —    82.7%
+ 9. aleatorio               18.0%    42.8%    27.9%    25.1%    35.8%    33.1%    19.5%    17.3%        —
+
+Ranking                           rating   promedio vs agentes
+ 1. dreamer_liga          +300 ± 18 (n=3)           60.8% ± 3.3
+ 2. ppo_vs_dreamer        +243 ± 243 (n=3)          53.9% ± 26.5
+ 3. ppo_liga              +237 ± 67 (n=3)           54.6% ± 5.8
+ 4. dreamer_selfplay      +234 ± 134 (n=3)          52.2% ± 13.4
+ 5. ppo_selfplay          +197 ± 13 (n=3)           49.2% ± 3.0
+ 6. dreamer_vs_ppo        +179 ± 197 (n=3)          44.9% ± 24.3
+ 7. dreamer_vs_aleatorio  +170 ± 22 (n=3)           45.8% ± 3.8
+ 8. ppo_vs_aleatorio      +130 ± 15 (n=3)           39.6% ± 4.9
+ 9. aleatorio               +0 ± 0 (n=3)                     —
+
+rating: tipo Elo (aleatorio = 0). promedio vs agentes: % de victorias promedio contra los demás modelos (sin contar al aleatorio).
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '36063']
+Launched headless footsies binary on port 36063.
+
+Semilla 1: juntando observaciones...
+   51,200 observaciones
+   ppo      it    0 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0186 | norma    22.6 (2.1 s)
+   ppo      it   50 | dormidas actor   0.0% | saturadas   0.0% | rango  93.8% | ajuste 0.0201 | norma    22.8 (0.4 s)
+   ppo      it  100 | dormidas actor   0.0% | saturadas   0.0% | rango  92.2% | ajuste 0.0200 | norma    23.0 (0.5 s)
+   ppo      it  150 | dormidas actor   0.0% | saturadas   0.0% | rango  92.2% | ajuste 0.0204 | norma    23.3 (0.5 s)
+   ppo      it  200 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0212 | norma    23.4 (0.4 s)
+   ppo      it  250 | dormidas actor   0.0% | saturadas   0.0% | rango  93.8% | ajuste 0.0212 | norma    23.6 (0.5 s)
+   ppo      it  300 | dormidas actor   0.0% | saturadas   0.0% | rango  93.8% | ajuste 0.0216 | norma    23.8 (0.4 s)
+   ppo      it  350 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0220 | norma    23.9 (0.4 s)
+   ppo      it  400 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0224 | norma    24.1 (0.5 s)
+   ppo      it  450 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0238 | norma    24.3 (0.4 s)
+   ppo      it  500 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0239 | norma    24.5 (0.4 s)
+   dreamer  it    0 | dormidas actor   0.0% | saturadas   nan% | rango  97.7% | ajuste 0.0074 | norma    55.4 (1.6 s)
+   dreamer  it   50 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0074 | norma    56.5 (1.5 s)
+   dreamer  it  100 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0076 | norma    57.4 (1.5 s)
+   dreamer  it  150 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0076 | norma    58.1 (1.5 s)
+   dreamer  it  200 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0076 | norma    58.9 (1.6 s)
+   dreamer  it  250 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0076 | norma    59.6 (1.7 s)
+   dreamer  it  300 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0076 | norma    60.2 (1.6 s)
+   dreamer  it  350 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0076 | norma    60.9 (1.6 s)
+   dreamer  it  400 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0076 | norma    61.6 (1.6 s)
+   dreamer  it  450 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0076 | norma    62.3 (1.5 s)
+   dreamer  it  500 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0077 | norma    63.0 (1.5 s)
+   dreamer  it  550 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0077 | norma    63.7 (1.5 s)
+   dreamer  it  600 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0077 | norma    64.4 (1.5 s)
+   dreamer  it  650 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0077 | norma    65.0 (1.5 s)
+   dreamer  it  700 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0078 | norma    65.7 (1.5 s)
+   dreamer  it  750 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    66.2 (1.6 s)
+   dreamer  it  800 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    66.8 (1.5 s)
+   dreamer  it  850 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    67.3 (1.5 s)
+   dreamer  it  900 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    67.9 (1.5 s)
+   dreamer  it  950 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    68.5 (1.5 s)
+   dreamer  it 1000 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    69.0 (1.5 s)
+
+Semilla 2: juntando observaciones...
+   51,200 observaciones
+   ppo      it    0 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0193 | norma    22.6 (0.4 s)
+   ppo      it   50 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0204 | norma    22.8 (0.4 s)
+   ppo      it  100 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0191 | norma    22.9 (0.4 s)
+   ppo      it  150 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0211 | norma    23.1 (0.5 s)
+   ppo      it  200 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0223 | norma    23.4 (0.4 s)
+   ppo      it  250 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0224 | norma    23.6 (0.4 s)
+   ppo      it  300 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0234 | norma    23.8 (0.4 s)
+   ppo      it  350 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0226 | norma    23.9 (0.4 s)
+   ppo      it  400 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0230 | norma    24.1 (0.5 s)
+   ppo      it  450 | dormidas actor   0.0% | saturadas   0.0% | rango  96.9% | ajuste 0.0232 | norma    24.2 (0.4 s)
+   ppo      it  500 | dormidas actor   0.0% | saturadas   0.0% | rango  96.9% | ajuste 0.0234 | norma    24.5 (0.4 s)
+   dreamer  it    0 | dormidas actor   0.0% | saturadas   nan% | rango  96.9% | ajuste 0.0073 | norma    55.4 (1.5 s)
+   dreamer  it   50 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0078 | norma    56.4 (1.6 s)
+   dreamer  it  100 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0075 | norma    57.4 (1.7 s)
+   dreamer  it  150 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0076 | norma    58.2 (1.5 s)
+   dreamer  it  200 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0076 | norma    59.0 (1.5 s)
+   dreamer  it  250 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0077 | norma    59.7 (1.5 s)
+   dreamer  it  300 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    60.4 (1.7 s)
+   dreamer  it  350 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0079 | norma    61.1 (1.6 s)
+   dreamer  it  400 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0079 | norma    61.7 (1.6 s)
+   dreamer  it  450 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0079 | norma    62.5 (1.5 s)
+   dreamer  it  500 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0079 | norma    63.2 (1.5 s)
+   dreamer  it  550 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0079 | norma    64.0 (1.5 s)
+   dreamer  it  600 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0079 | norma    64.8 (1.6 s)
+   dreamer  it  650 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0078 | norma    65.6 (1.5 s)
+   dreamer  it  700 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0078 | norma    66.3 (1.5 s)
+   dreamer  it  750 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    66.9 (1.7 s)
+   dreamer  it  800 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    67.6 (1.8 s)
+   dreamer  it  850 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    68.1 (1.5 s)
+   dreamer  it  900 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    68.7 (1.5 s)
+   dreamer  it  950 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    69.3 (1.5 s)
+   dreamer  it 1000 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0078 | norma    69.9 (1.5 s)
+
+Semilla 3: juntando observaciones...
+   51,200 observaciones
+   ppo      it    0 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0180 | norma    22.6 (0.4 s)
+   ppo      it   50 | dormidas actor   0.0% | saturadas   0.0% | rango  92.2% | ajuste 0.0205 | norma    22.9 (0.4 s)
+   ppo      it  100 | dormidas actor   0.0% | saturadas   0.0% | rango  93.8% | ajuste 0.0201 | norma    23.1 (0.4 s)
+   ppo      it  150 | dormidas actor   0.0% | saturadas   0.0% | rango  92.2% | ajuste 0.0211 | norma    23.4 (0.4 s)
+   ppo      it  200 | dormidas actor   0.0% | saturadas   0.0% | rango  93.8% | ajuste 0.0216 | norma    23.7 (0.4 s)
+   ppo      it  250 | dormidas actor   0.0% | saturadas   0.0% | rango  93.8% | ajuste 0.0220 | norma    24.0 (0.5 s)
+   ppo      it  300 | dormidas actor   0.0% | saturadas   0.0% | rango  93.8% | ajuste 0.0224 | norma    24.1 (0.5 s)
+   ppo      it  350 | dormidas actor   0.0% | saturadas   0.0% | rango  93.8% | ajuste 0.0230 | norma    24.3 (0.5 s)
+   ppo      it  400 | dormidas actor   0.0% | saturadas   0.0% | rango  93.8% | ajuste 0.0235 | norma    24.5 (0.4 s)
+   ppo      it  450 | dormidas actor   0.0% | saturadas   0.0% | rango  93.8% | ajuste 0.0243 | norma    24.6 (0.4 s)
+   ppo      it  500 | dormidas actor   0.0% | saturadas   0.0% | rango  95.3% | ajuste 0.0238 | norma    24.7 (0.4 s)
+   dreamer  it    0 | dormidas actor   0.0% | saturadas   nan% | rango  97.7% | ajuste 0.0060 | norma    55.4 (1.5 s)
+   dreamer  it   50 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0060 | norma    56.5 (1.6 s)
+   dreamer  it  100 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0061 | norma    57.4 (1.5 s)
+   dreamer  it  150 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0061 | norma    58.1 (1.5 s)
+   dreamer  it  200 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0063 | norma    58.9 (1.7 s)
+   dreamer  it  250 | dormidas actor   0.0% | saturadas   nan% | rango  95.3% | ajuste 0.0064 | norma    59.6 (1.5 s)
+   dreamer  it  300 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0064 | norma    60.3 (1.5 s)
+   dreamer  it  350 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0064 | norma    61.0 (1.5 s)
+   dreamer  it  400 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0064 | norma    61.8 (1.6 s)
+   dreamer  it  450 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0063 | norma    62.5 (1.7 s)
+   dreamer  it  500 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0063 | norma    63.3 (1.5 s)
+   dreamer  it  550 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0063 | norma    64.0 (1.5 s)
+   dreamer  it  600 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0063 | norma    64.7 (1.5 s)
+   dreamer  it  650 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0063 | norma    65.4 (1.6 s)
+   dreamer  it  700 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0063 | norma    66.0 (1.5 s)
+   dreamer  it  750 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0063 | norma    66.6 (1.6 s)
+   dreamer  it  800 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0064 | norma    67.2 (1.5 s)
+   dreamer  it  850 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0064 | norma    67.8 (1.6 s)
+   dreamer  it  900 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0064 | norma    68.3 (1.7 s)
+   dreamer  it  950 | dormidas actor   0.0% | saturadas   nan% | rango  94.5% | ajuste 0.0064 | norma    68.8 (1.5 s)
+   dreamer  it 1000 | dormidas actor   0.0% | saturadas   nan% | rango  93.8% | ajuste 0.0064 | norma    69.4 (1.9 s)
+Terminated footsies server process (PID: 50936).
+
+Datos guardados en resultados/plasticidad.csv
+Gráfico guardado en graficos/plasticidad.png
+21 archivos, 24 corridas:
+   dreamer_liga_s1              rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_liga_s2              rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_liga_s3              rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_selfplay_s1          rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_selfplay_s2          rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_selfplay_s3          rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_vs_aleatorio_s1      rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_vs_aleatorio_s2      rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_vs_aleatorio_s3      rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_vs_ppo_s1            rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_vs_ppo_s2            rivales: PPOambosLadosVSRandom, aleatorio
+   dreamer_vs_ppo_s3            rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_liga_s1                  rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_liga_s2                  rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_liga_s3                  rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_selfplay_s1              rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_selfplay_s2              rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_selfplay_s3              rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_vs_aleatorio_s1          rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_vs_aleatorio_s2          rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_vs_aleatorio_s3          rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_vs_dreamer_s1            rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_vs_dreamer_s2            rivales: PPOambosLadosVSRandom, aleatorio
+   ppo_vs_dreamer_s3            rivales: PPOambosLadosVSRandom, aleatorio
+Datos guardados en graficos/curvas.csv
+Gráfico guardado en graficos/curvas_vs_PPOambosLadosVSRandom.png
+Gráfico guardado en graficos/curvas_vs_aleatorio.png
