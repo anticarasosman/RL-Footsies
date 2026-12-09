@@ -1,0 +1,55 @@
+Entrenando ppo en modo vs_aleatorio, semilla 2, 500 iteraciones → ppo_vs_aleatorio_s2
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '35255']
+Launched headless footsies binary on port 35255.
+Iteración   10 | vs rival de entrenamiento: como p1  53.4% | como p2  51.9% | total  52.6% | 454 partidas (0 empates) | entropia 2.1888 | approx_kl 0.0002 | clipfrac 0.0000 | 0.08M pasos | 0.1 min
+Iteración   20 | vs rival de entrenamiento: como p1  49.5% | como p2  53.7% | total  51.6% | 376 partidas (0 empates) | entropia 2.1755 | approx_kl 0.0004 | clipfrac 0.0000 | 0.16M pasos | 0.3 min
+Iteración   30 | vs rival de entrenamiento: como p1  53.4% | como p2  55.8% | total  54.7% | 419 partidas (0 empates) | entropia 2.0959 | approx_kl 0.0023 | clipfrac 0.0000 | 0.25M pasos | 0.4 min
+Iteración   40 | vs rival de entrenamiento: como p1  57.1% | como p2  59.8% | total  58.5% | 653 partidas (0 empates) | entropia 2.0171 | approx_kl 0.0004 | clipfrac 0.0000 | 0.33M pasos | 0.5 min
+Iteración   50 | vs rival de entrenamiento: como p1  57.3% | como p2  58.2% | total  57.7% | 691 partidas (0 empates) | entropia 2.0595 | approx_kl 0.0013 | clipfrac 0.0000 | 0.41M pasos | 0.7 min
+Iteración   60 | vs rival de entrenamiento: como p1  62.8% | como p2  62.5% | total  62.6% | 838 partidas (0 empates) | entropia 1.8809 | approx_kl 0.0021 | clipfrac 0.0000 | 0.49M pasos | 0.8 min
+Iteración   70 | vs rival de entrenamiento: como p1  58.8% | como p2  62.8% | total  60.8% | 973 partidas (0 empates) | entropia 1.7432 | approx_kl 0.0010 | clipfrac 0.0000 | 0.57M pasos | 0.9 min
+Iteración   80 | vs rival de entrenamiento: como p1  62.6% | como p2  62.2% | total  62.4% | 860 partidas (0 empates) | entropia 1.6490 | approx_kl 0.0034 | clipfrac 0.0000 | 0.66M pasos | 1.1 min
+Iteración   90 | vs rival de entrenamiento: como p1  61.6% | como p2  67.3% | total  64.5% | 782 partidas (0 empates) | entropia 1.9212 | approx_kl 0.0012 | clipfrac 0.0000 | 0.74M pasos | 1.2 min
+Iteración  100 | vs rival de entrenamiento: como p1  60.1% | como p2  64.2% | total  62.2% | 957 partidas (0 empates) | entropia 1.8898 | approx_kl 0.0021 | clipfrac 0.0000 | 0.82M pasos | 1.4 min
+Iteración  110 | vs rival de entrenamiento: como p1  62.8% | como p2  64.3% | total  63.5% | 1041 partidas (0 empates) | entropia 1.8715 | approx_kl 0.0005 | clipfrac 0.0000 | 0.90M pasos | 1.5 min
+Iteración  120 | vs rival de entrenamiento: como p1  67.4% | como p2  63.5% | total  65.6% | 1086 partidas (0 empates) | entropia 1.8288 | approx_kl 0.0015 | clipfrac 0.0000 | 0.98M pasos | 1.7 min
+Iteración  130 | vs rival de entrenamiento: como p1  64.3% | como p2  65.9% | total  65.1% | 1139 partidas (0 empates) | entropia 1.7195 | approx_kl 0.0047 | clipfrac 0.0107 | 1.06M pasos | 1.8 min
+Iteración  140 | vs rival de entrenamiento: como p1  65.3% | como p2  65.7% | total  65.5% | 1290 partidas (0 empates) | entropia 1.7677 | approx_kl 0.0026 | clipfrac 0.0000 | 1.15M pasos | 2.0 min
+Iteración  150 | vs rival de entrenamiento: como p1  67.5% | como p2  63.2% | total  65.5% | 1224 partidas (0 empates) | entropia 1.7328 | approx_kl 0.0018 | clipfrac 0.0000 | 1.23M pasos | 2.1 min
+Iteración  160 | vs rival de entrenamiento: como p1  64.9% | como p2  66.8% | total  65.8% | 1292 partidas (0 empates) | entropia 1.8420 | approx_kl 0.0040 | clipfrac 0.0454 | 1.31M pasos | 2.3 min
+Iteración  170 | vs rival de entrenamiento: como p1  64.6% | como p2  66.3% | total  65.4% | 1403 partidas (0 empates) | entropia 1.8099 | approx_kl 0.0053 | clipfrac 0.0220 | 1.39M pasos | 2.5 min
+Iteración  180 | vs rival de entrenamiento: como p1  65.3% | como p2  67.3% | total  66.3% | 1335 partidas (0 empates) | entropia 1.8111 | approx_kl 0.0018 | clipfrac 0.0000 | 1.47M pasos | 2.6 min
+Iteración  190 | vs rival de entrenamiento: como p1  65.7% | como p2  65.4% | total  65.5% | 1288 partidas (0 empates) | entropia 1.8258 | approx_kl 0.0013 | clipfrac 0.0000 | 1.56M pasos | 2.8 min
+Iteración  200 | vs rival de entrenamiento: como p1  71.6% | como p2  67.3% | total  69.6% | 1099 partidas (0 empates) | entropia 1.7342 | approx_kl 0.0050 | clipfrac 0.0557 | 1.64M pasos | 2.9 min
+Iteración  210 | vs rival de entrenamiento: como p1  70.4% | como p2  69.1% | total  69.8% | 1224 partidas (0 empates) | entropia 1.7603 | approx_kl 0.0015 | clipfrac 0.0000 | 1.72M pasos | 3.1 min
+Iteración  220 | vs rival de entrenamiento: como p1  69.4% | como p2  70.0% | total  69.7% | 1506 partidas (0 empates) | entropia 1.3914 | approx_kl 0.0030 | clipfrac 0.0059 | 1.80M pasos | 3.2 min
+Iteración  230 | vs rival de entrenamiento: como p1  75.3% | como p2  71.0% | total  73.2% | 1643 partidas (0 empates) | entropia 1.5088 | approx_kl 0.0017 | clipfrac 0.0000 | 1.88M pasos | 3.4 min
+Iteración  240 | vs rival de entrenamiento: como p1  73.2% | como p2  70.4% | total  71.9% | 1372 partidas (0 empates) | entropia 1.7203 | approx_kl 0.0064 | clipfrac 0.0630 | 1.97M pasos | 3.6 min
+Iteración  250 | vs rival de entrenamiento: como p1  72.5% | como p2  68.4% | total  70.6% | 1197 partidas (0 empates) | entropia 1.6801 | approx_kl 0.0022 | clipfrac 0.0181 | 2.05M pasos | 3.7 min
+Iteración  260 | vs rival de entrenamiento: como p1  74.2% | como p2  69.6% | total  72.0% | 1508 partidas (0 empates) | entropia 1.5121 | approx_kl 0.0006 | clipfrac 0.0000 | 2.13M pasos | 3.9 min
+Iteración  270 | vs rival de entrenamiento: como p1  75.3% | como p2  75.4% | total  75.4% | 1660 partidas (0 empates) | entropia 1.5298 | approx_kl 0.0044 | clipfrac 0.0474 | 2.21M pasos | 4.1 min
+Iteración  280 | vs rival de entrenamiento: como p1  74.4% | como p2  75.5% | total  74.9% | 1701 partidas (0 empates) | entropia 1.3443 | approx_kl 0.0028 | clipfrac 0.0098 | 2.29M pasos | 4.2 min
+Iteración  290 | vs rival de entrenamiento: como p1  73.8% | como p2  73.7% | total  73.7% | 1889 partidas (0 empates) | entropia 1.2887 | approx_kl 0.0010 | clipfrac 0.0000 | 2.38M pasos | 4.4 min
+Iteración  300 | vs rival de entrenamiento: como p1  75.7% | como p2  76.1% | total  75.9% | 1759 partidas (0 empates) | entropia 1.3600 | approx_kl 0.0039 | clipfrac 0.0122 | 2.46M pasos | 4.6 min
+Iteración  310 | vs rival de entrenamiento: como p1  75.4% | como p2  78.6% | total  76.8% | 1745 partidas (0 empates) | entropia 1.3536 | approx_kl 0.0032 | clipfrac 0.0190 | 2.54M pasos | 4.8 min
+Iteración  320 | vs rival de entrenamiento: como p1  77.5% | como p2  78.3% | total  77.9% | 1751 partidas (0 empates) | entropia 1.3416 | approx_kl 0.0028 | clipfrac 0.0332 | 2.62M pasos | 4.9 min
+Iteración  330 | vs rival de entrenamiento: como p1  75.5% | como p2  76.9% | total  76.1% | 1710 partidas (0 empates) | entropia 1.2196 | approx_kl 0.0015 | clipfrac 0.0117 | 2.70M pasos | 5.1 min
+Iteración  340 | vs rival de entrenamiento: como p1  81.2% | como p2  81.5% | total  81.4% | 1770 partidas (0 empates) | entropia 1.1717 | approx_kl 0.0018 | clipfrac 0.0073 | 2.79M pasos | 5.3 min
+Iteración  350 | vs rival de entrenamiento: como p1  81.5% | como p2  80.3% | total  80.9% | 1863 partidas (0 empates) | entropia 1.1353 | approx_kl 0.0014 | clipfrac 0.0029 | 2.87M pasos | 5.5 min
+Iteración  360 | vs rival de entrenamiento: como p1  77.0% | como p2  78.9% | total  77.9% | 1745 partidas (0 empates) | entropia 1.1228 | approx_kl 0.0019 | clipfrac 0.0078 | 2.95M pasos | 5.7 min
+Iteración  370 | vs rival de entrenamiento: como p1  81.5% | como p2  79.3% | total  80.4% | 1894 partidas (0 empates) | entropia 1.0620 | approx_kl 0.0011 | clipfrac 0.0005 | 3.03M pasos | 5.9 min
+Iteración  380 | vs rival de entrenamiento: como p1  80.6% | como p2  81.9% | total  81.3% | 1932 partidas (0 empates) | entropia 1.0967 | approx_kl 0.0013 | clipfrac 0.0063 | 3.11M pasos | 6.1 min
+Iteración  390 | vs rival de entrenamiento: como p1  84.5% | como p2  81.5% | total  83.0% | 1873 partidas (0 empates) | entropia 1.0249 | approx_kl 0.0026 | clipfrac 0.0200 | 3.19M pasos | 6.2 min
+Iteración  400 | vs rival de entrenamiento: como p1  83.8% | como p2  82.6% | total  83.2% | 2036 partidas (0 empates) | entropia 0.9186 | approx_kl 0.0020 | clipfrac 0.0059 | 3.28M pasos | 6.4 min
+Iteración  410 | vs rival de entrenamiento: como p1  84.0% | como p2  84.3% | total  84.2% | 2027 partidas (0 empates) | entropia 1.0274 | approx_kl 0.0020 | clipfrac 0.0171 | 3.36M pasos | 6.6 min
+Iteración  420 | vs rival de entrenamiento: como p1  85.3% | como p2  84.0% | total  84.7% | 1968 partidas (0 empates) | entropia 1.0025 | approx_kl 0.0013 | clipfrac 0.0020 | 3.44M pasos | 6.8 min
+Iteración  430 | vs rival de entrenamiento: como p1  83.1% | como p2  83.7% | total  83.5% | 1976 partidas (0 empates) | entropia 1.0010 | approx_kl 0.0014 | clipfrac 0.0112 | 3.52M pasos | 7.0 min
+Iteración  440 | vs rival de entrenamiento: como p1  87.2% | como p2  85.7% | total  86.4% | 2081 partidas (0 empates) | entropia 0.9913 | approx_kl 0.0031 | clipfrac 0.0327 | 3.60M pasos | 7.2 min
+Iteración  450 | vs rival de entrenamiento: como p1  84.7% | como p2  84.4% | total  84.6% | 2113 partidas (0 empates) | entropia 1.0756 | approx_kl 0.0011 | clipfrac 0.0034 | 3.69M pasos | 7.3 min
+Iteración  460 | vs rival de entrenamiento: como p1  84.0% | como p2  83.8% | total  83.9% | 2119 partidas (0 empates) | entropia 0.9760 | approx_kl 0.0022 | clipfrac 0.0220 | 3.77M pasos | 7.5 min
+Iteración  470 | vs rival de entrenamiento: como p1  86.5% | como p2  85.7% | total  86.1% | 2139 partidas (0 empates) | entropia 1.0110 | approx_kl 0.0012 | clipfrac 0.0005 | 3.85M pasos | 7.7 min
+Iteración  480 | vs rival de entrenamiento: como p1  84.7% | como p2  85.0% | total  84.9% | 2109 partidas (0 empates) | entropia 0.9932 | approx_kl 0.0011 | clipfrac 0.0054 | 3.93M pasos | 7.9 min
+Iteración  490 | vs rival de entrenamiento: como p1  86.8% | como p2  85.3% | total  86.0% | 2076 partidas (0 empates) | entropia 0.9663 | approx_kl 0.0028 | clipfrac 0.0205 | 4.01M pasos | 8.0 min
+Iteración  500 | vs rival de entrenamiento: como p1  86.8% | como p2  84.7% | total  85.8% | 2130 partidas (0 empates) | entropia 1.0037 | approx_kl 0.0018 | clipfrac 0.0049 | 4.10M pasos | 8.2 min
+Modelo guardado en agentes_plasticidad/ppo_vs_aleatorio_s2.pt
+Terminated footsies server process (PID: 4888).

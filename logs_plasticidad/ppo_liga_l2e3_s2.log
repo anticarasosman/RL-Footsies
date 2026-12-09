@@ -1,0 +1,106 @@
+Entrenando ppo en modo liga, semilla 2, 500 iteraciones → ppo_liga_l2e3_s2
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '35051']
+Launched headless footsies binary on port 35051.
+PPO con L2 Init, λ = 0.001
+Iteración   10 | vs rival de entrenamiento: como p1  47.7% | como p2  50.0% | total  48.9% | 403 partidas (0 empates) | entropia 2.1896 | approx_kl 0.0005 | clipfrac 0.0000 | 0.08M pasos | 0.1 min
+               liga: 1 fotos, rival actual 4x / antiguo 6x
+Iteración   20 | vs rival de entrenamiento: como p1  51.9% | como p2  49.8% | total  50.8% | 394 partidas (0 empates) | entropia 2.1849 | approx_kl 0.0001 | clipfrac 0.0000 | 0.16M pasos | 0.3 min
+               liga: 2 fotos, rival actual 4x / antiguo 6x
+Iteración   30 | vs rival de entrenamiento: como p1  46.9% | como p2  52.4% | total  49.4% | 233 partidas (0 empates) | entropia 2.1756 | approx_kl 0.0002 | clipfrac 0.0000 | 0.25M pasos | 0.4 min
+               liga: 3 fotos, rival actual 5x / antiguo 5x
+Iteración   40 | vs rival de entrenamiento: como p1  52.5% | como p2  50.0% | total  51.2% | 248 partidas (0 empates) | entropia 2.1803 | approx_kl 0.0002 | clipfrac 0.0000 | 0.33M pasos | 0.5 min
+               liga: 4 fotos, rival actual 6x / antiguo 4x
+Iteración   50 | vs rival de entrenamiento: como p1  55.9% | como p2  54.9% | total  55.5% | 420 partidas (0 empates) | entropia 2.1668 | approx_kl 0.0004 | clipfrac 0.0000 | 0.41M pasos | 0.6 min
+               liga: 5 fotos, rival actual 6x / antiguo 4x
+Iteración   60 | vs rival de entrenamiento: como p1  55.0% | como p2  57.7% | total  56.4% | 468 partidas (0 empates) | entropia 2.1450 | approx_kl 0.0002 | clipfrac 0.0000 | 0.49M pasos | 0.8 min
+               liga: 6 fotos, rival actual 6x / antiguo 4x
+Iteración   70 | vs rival de entrenamiento: como p1  53.4% | como p2  52.9% | total  53.2% | 476 partidas (0 empates) | entropia 2.0792 | approx_kl 0.0018 | clipfrac 0.0000 | 0.57M pasos | 1.0 min
+               liga: 7 fotos, rival actual 5x / antiguo 5x
+Iteración   80 | vs rival de entrenamiento: como p1  49.3% | como p2  49.6% | total  49.4% | 512 partidas (0 empates) | entropia 2.0231 | approx_kl 0.0003 | clipfrac 0.0000 | 0.66M pasos | 1.1 min
+               liga: 8 fotos, rival actual 5x / antiguo 5x
+Iteración   90 | vs rival de entrenamiento: como p1  51.8% | como p2  55.0% | total  53.2% | 551 partidas (0 empates) | entropia 1.9969 | approx_kl 0.0020 | clipfrac 0.0000 | 0.74M pasos | 1.3 min
+               liga: 9 fotos, rival actual 2x / antiguo 8x
+Iteración  100 | vs rival de entrenamiento: como p1  52.1% | como p2  55.5% | total  53.8% | 1133 partidas (0 empates) | entropia 1.9248 | approx_kl 0.0016 | clipfrac 0.0000 | 0.82M pasos | 1.4 min
+               liga: 10 fotos, rival actual 5x / antiguo 5x
+Iteración  110 | vs rival de entrenamiento: como p1  53.1% | como p2  55.4% | total  54.3% | 964 partidas (0 empates) | entropia 1.7976 | approx_kl 0.0074 | clipfrac 0.1509 | 0.90M pasos | 1.6 min
+               liga: 11 fotos, rival actual 5x / antiguo 5x
+Iteración  120 | vs rival de entrenamiento: como p1  50.2% | como p2  51.8% | total  51.0% | 1296 partidas (0 empates) | entropia 1.7903 | approx_kl 0.0007 | clipfrac 0.0000 | 0.98M pasos | 1.8 min
+               liga: 12 fotos, rival actual 7x / antiguo 3x
+Iteración  130 | vs rival de entrenamiento: como p1  50.8% | como p2  49.1% | total  50.0% | 1305 partidas (0 empates) | entropia 1.9584 | approx_kl 0.0053 | clipfrac 0.0034 | 1.06M pasos | 1.9 min
+               liga: 13 fotos, rival actual 9x / antiguo 1x
+Iteración  140 | vs rival de entrenamiento: como p1  51.4% | como p2  53.2% | total  52.3% | 1220 partidas (0 empates) | entropia 1.9929 | approx_kl 0.0013 | clipfrac 0.0000 | 1.15M pasos | 2.1 min
+               liga: 14 fotos, rival actual 4x / antiguo 6x
+Iteración  150 | vs rival de entrenamiento: como p1  51.5% | como p2  55.1% | total  53.4% | 1163 partidas (0 empates) | entropia 1.9790 | approx_kl 0.0007 | clipfrac 0.0000 | 1.23M pasos | 2.2 min
+               liga: 15 fotos, rival actual 4x / antiguo 6x
+Iteración  160 | vs rival de entrenamiento: como p1  54.2% | como p2  58.0% | total  56.2% | 1201 partidas (0 empates) | entropia 1.9322 | approx_kl 0.0058 | clipfrac 0.0225 | 1.31M pasos | 2.4 min
+               liga: 16 fotos, rival actual 7x / antiguo 3x
+Iteración  170 | vs rival de entrenamiento: como p1  51.0% | como p2  55.9% | total  53.6% | 912 partidas (0 empates) | entropia 1.8982 | approx_kl 0.0019 | clipfrac 0.0000 | 1.39M pasos | 2.5 min
+               liga: 17 fotos, rival actual 6x / antiguo 4x
+Iteración  180 | vs rival de entrenamiento: como p1  56.8% | como p2  50.0% | total  53.5% | 1092 partidas (0 empates) | entropia 1.9807 | approx_kl 0.0042 | clipfrac 0.0190 | 1.47M pasos | 2.7 min
+               liga: 18 fotos, rival actual 8x / antiguo 2x
+Iteración  190 | vs rival de entrenamiento: como p1  53.7% | como p2  51.6% | total  52.7% | 1149 partidas (0 empates) | entropia 1.9064 | approx_kl 0.0008 | clipfrac 0.0000 | 1.56M pasos | 2.9 min
+               liga: 19 fotos, rival actual 6x / antiguo 4x
+Iteración  200 | vs rival de entrenamiento: como p1  50.9% | como p2  49.6% | total  50.2% | 1538 partidas (0 empates) | entropia 1.9263 | approx_kl 0.0090 | clipfrac 0.0923 | 1.64M pasos | 3.0 min
+               liga: 20 fotos, rival actual 8x / antiguo 2x
+Iteración  210 | vs rival de entrenamiento: como p1  50.4% | como p2  50.8% | total  50.6% | 1219 partidas (0 empates) | entropia 1.9205 | approx_kl 0.0012 | clipfrac 0.0000 | 1.72M pasos | 3.2 min
+               liga: 21 fotos, rival actual 5x / antiguo 5x
+Iteración  220 | vs rival de entrenamiento: como p1  53.3% | como p2  57.6% | total  55.5% | 1103 partidas (0 empates) | entropia 1.9952 | approx_kl 0.0007 | clipfrac 0.0000 | 1.80M pasos | 3.4 min
+               liga: 22 fotos, rival actual 4x / antiguo 6x
+Iteración  230 | vs rival de entrenamiento: como p1  51.1% | como p2  50.6% | total  50.8% | 1043 partidas (0 empates) | entropia 1.9559 | approx_kl 0.0053 | clipfrac 0.0249 | 1.88M pasos | 3.5 min
+               liga: 23 fotos, rival actual 7x / antiguo 3x
+Iteración  240 | vs rival de entrenamiento: como p1  54.4% | como p2  56.5% | total  55.5% | 779 partidas (0 empates) | entropia 1.9553 | approx_kl 0.0017 | clipfrac 0.0000 | 1.97M pasos | 3.7 min
+               liga: 24 fotos, rival actual 4x / antiguo 6x
+Iteración  250 | vs rival de entrenamiento: como p1  52.7% | como p2  59.3% | total  56.0% | 1072 partidas (0 empates) | entropia 1.9135 | approx_kl 0.0015 | clipfrac 0.0000 | 2.05M pasos | 3.8 min
+               liga: 25 fotos, rival actual 5x / antiguo 5x
+Iteración  260 | vs rival de entrenamiento: como p1  54.4% | como p2  51.7% | total  53.1% | 912 partidas (0 empates) | entropia 1.9112 | approx_kl 0.0009 | clipfrac 0.0000 | 2.13M pasos | 4.0 min
+               liga: 26 fotos, rival actual 6x / antiguo 4x
+Iteración  270 | vs rival de entrenamiento: como p1  51.2% | como p2  52.3% | total  51.8% | 1242 partidas (0 empates) | entropia 1.7420 | approx_kl 0.0027 | clipfrac 0.0029 | 2.21M pasos | 4.2 min
+               liga: 27 fotos, rival actual 6x / antiguo 4x
+Iteración  280 | vs rival de entrenamiento: como p1  54.6% | como p2  53.7% | total  54.1% | 1586 partidas (0 empates) | entropia 1.6562 | approx_kl 0.0057 | clipfrac 0.0454 | 2.29M pasos | 4.3 min
+               liga: 28 fotos, rival actual 6x / antiguo 4x
+Iteración  290 | vs rival de entrenamiento: como p1  54.8% | como p2  56.2% | total  55.5% | 1669 partidas (0 empates) | entropia 1.4694 | approx_kl 0.0036 | clipfrac 0.0361 | 2.38M pasos | 4.5 min
+               liga: 29 fotos, rival actual 5x / antiguo 5x
+Iteración  300 | vs rival de entrenamiento: como p1  53.6% | como p2  59.5% | total  56.5% | 1730 partidas (0 empates) | entropia 1.5992 | approx_kl 0.0026 | clipfrac 0.0059 | 2.46M pasos | 4.7 min
+               liga: 30 fotos, rival actual 4x / antiguo 6x
+Iteración  310 | vs rival de entrenamiento: como p1  56.5% | como p2  61.6% | total  59.1% | 1685 partidas (0 empates) | entropia 1.6575 | approx_kl 0.0015 | clipfrac 0.0000 | 2.54M pasos | 4.8 min
+               liga: 31 fotos, rival actual 2x / antiguo 8x
+Iteración  320 | vs rival de entrenamiento: como p1  56.4% | como p2  54.2% | total  55.3% | 1780 partidas (0 empates) | entropia 1.5993 | approx_kl 0.0039 | clipfrac 0.0107 | 2.62M pasos | 5.0 min
+               liga: 32 fotos, rival actual 6x / antiguo 4x
+Iteración  330 | vs rival de entrenamiento: como p1  51.4% | como p2  52.4% | total  51.9% | 1803 partidas (0 empates) | entropia 1.6560 | approx_kl 0.0053 | clipfrac 0.0488 | 2.70M pasos | 5.2 min
+               liga: 33 fotos, rival actual 7x / antiguo 3x
+Iteración  340 | vs rival de entrenamiento: como p1  55.3% | como p2  54.2% | total  54.7% | 1708 partidas (0 empates) | entropia 1.5381 | approx_kl 0.0014 | clipfrac 0.0020 | 2.79M pasos | 5.3 min
+               liga: 34 fotos, rival actual 6x / antiguo 4x
+Iteración  350 | vs rival de entrenamiento: como p1  53.8% | como p2  55.6% | total  54.7% | 1912 partidas (0 empates) | entropia 1.5477 | approx_kl 0.0032 | clipfrac 0.0332 | 2.87M pasos | 5.5 min
+               liga: 35 fotos, rival actual 5x / antiguo 5x
+Iteración  360 | vs rival de entrenamiento: como p1  57.0% | como p2  52.6% | total  54.8% | 1641 partidas (0 empates) | entropia 1.5713 | approx_kl 0.0012 | clipfrac 0.0000 | 2.95M pasos | 5.7 min
+               liga: 36 fotos, rival actual 6x / antiguo 4x
+Iteración  370 | vs rival de entrenamiento: como p1  54.4% | como p2  52.4% | total  53.5% | 1706 partidas (0 empates) | entropia 1.6872 | approx_kl 0.0069 | clipfrac 0.0903 | 3.03M pasos | 5.8 min
+               liga: 37 fotos, rival actual 4x / antiguo 6x
+Iteración  380 | vs rival de entrenamiento: como p1  54.1% | como p2  52.4% | total  53.3% | 1769 partidas (0 empates) | entropia 1.7316 | approx_kl 0.0012 | clipfrac 0.0000 | 3.11M pasos | 6.0 min
+               liga: 38 fotos, rival actual 5x / antiguo 5x
+Iteración  390 | vs rival de entrenamiento: como p1  54.5% | como p2  57.3% | total  55.9% | 1549 partidas (0 empates) | entropia 1.6399 | approx_kl 0.0034 | clipfrac 0.0332 | 3.19M pasos | 6.2 min
+               liga: 39 fotos, rival actual 5x / antiguo 5x
+Iteración  400 | vs rival de entrenamiento: como p1  55.7% | como p2  55.0% | total  55.3% | 1711 partidas (0 empates) | entropia 1.6493 | approx_kl 0.0031 | clipfrac 0.0259 | 3.28M pasos | 6.3 min
+               liga: 40 fotos, rival actual 3x / antiguo 7x
+Iteración  410 | vs rival de entrenamiento: como p1  53.8% | como p2  50.1% | total  52.0% | 1733 partidas (0 empates) | entropia 1.6398 | approx_kl 0.0022 | clipfrac 0.0063 | 3.36M pasos | 6.5 min
+               liga: 41 fotos, rival actual 3x / antiguo 7x
+Iteración  420 | vs rival de entrenamiento: como p1  53.6% | como p2  51.7% | total  52.7% | 1426 partidas (0 empates) | entropia 1.7753 | approx_kl 0.0067 | clipfrac 0.0874 | 3.44M pasos | 6.7 min
+               liga: 42 fotos, rival actual 4x / antiguo 6x
+Iteración  430 | vs rival de entrenamiento: como p1  52.0% | como p2  50.7% | total  51.4% | 1867 partidas (0 empates) | entropia 1.6584 | approx_kl 0.0008 | clipfrac 0.0000 | 3.52M pasos | 6.8 min
+               liga: 43 fotos, rival actual 8x / antiguo 2x
+Iteración  440 | vs rival de entrenamiento: como p1  56.9% | como p2  55.0% | total  55.9% | 1906 partidas (0 empates) | entropia 1.5232 | approx_kl 0.0037 | clipfrac 0.0327 | 3.60M pasos | 7.0 min
+               liga: 44 fotos, rival actual 5x / antiguo 5x
+Iteración  450 | vs rival de entrenamiento: como p1  54.1% | como p2  57.0% | total  55.6% | 1990 partidas (0 empates) | entropia 1.6209 | approx_kl 0.0013 | clipfrac 0.0083 | 3.69M pasos | 7.2 min
+               liga: 45 fotos, rival actual 5x / antiguo 5x
+Iteración  460 | vs rival de entrenamiento: como p1  52.6% | como p2  53.7% | total  53.2% | 1749 partidas (0 empates) | entropia 1.7481 | approx_kl 0.0021 | clipfrac 0.0068 | 3.77M pasos | 7.4 min
+               liga: 46 fotos, rival actual 6x / antiguo 4x
+Iteración  470 | vs rival de entrenamiento: como p1  54.2% | como p2  50.7% | total  52.5% | 1671 partidas (0 empates) | entropia 1.6956 | approx_kl 0.0029 | clipfrac 0.0181 | 3.85M pasos | 7.5 min
+               liga: 47 fotos, rival actual 6x / antiguo 4x
+Iteración  480 | vs rival de entrenamiento: como p1  53.5% | como p2  48.2% | total  50.9% | 1516 partidas (0 empates) | entropia 1.7856 | approx_kl 0.0011 | clipfrac 0.0000 | 3.93M pasos | 7.7 min
+               liga: 48 fotos, rival actual 6x / antiguo 4x
+Iteración  490 | vs rival de entrenamiento: como p1  52.2% | como p2  52.6% | total  52.4% | 1609 partidas (0 empates) | entropia 1.7791 | approx_kl 0.0054 | clipfrac 0.0562 | 4.01M pasos | 7.9 min
+               liga: 49 fotos, rival actual 5x / antiguo 5x
+Iteración  500 | vs rival de entrenamiento: como p1  54.9% | como p2  53.0% | total  53.9% | 1765 partidas (0 empates) | entropia 1.6779 | approx_kl 0.0016 | clipfrac 0.0005 | 4.10M pasos | 8.0 min
+               liga: 50 fotos, rival actual 3x / antiguo 7x
+Modelo guardado en agentes_plasticidad/ppo_liga_l2e3_s2.pt
+Terminated footsies server process (PID: 9106).

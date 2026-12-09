@@ -1,0 +1,56 @@
+Launching with command: ['/home/anticarasosman/footsies-proyecto/.venv/lib/python3.10/site-packages/footsiesgym/binaries/footsies_binaries_headless/footsies.x86_64', '-batchmode', '--grpc', '--port', '39765']
+Launched headless footsies binary on port 39765.
+
+11 jugadores, 19 enfrentamientos de 2048 pasos.
+
+[ 1/19] ppo_vs_aleatorio_s1        vs ppo_liga_l2e3_s1            47.5%  (0.1 min)
+[ 2/19] ppo_vs_aleatorio_s1        vs ppo_liga_l2e2_s1            76.0%  (0.3 min)
+[ 3/19] ppo_selfplay_s1            vs ppo_liga_l2e3_s1            48.9%  (0.4 min)
+[ 4/19] ppo_selfplay_s1            vs ppo_liga_l2e2_s1            57.1%  (0.5 min)
+[ 5/19] ppo_liga_s1                vs ppo_liga_l2e3_s1            45.5%  (0.6 min)
+[ 6/19] ppo_liga_s1                vs ppo_liga_l2e2_s1            54.7%  (0.8 min)
+[ 7/19] ppo_vs_dreamer_s1          vs ppo_liga_l2e3_s1            55.7%  (0.9 min)
+[ 8/19] ppo_vs_dreamer_s1          vs ppo_liga_l2e2_s1            64.4%  (1.0 min)
+[ 9/19] dreamer_vs_aleatorio_s1    vs ppo_liga_l2e3_s1            76.9%  (1.2 min)
+[10/19] dreamer_vs_aleatorio_s1    vs ppo_liga_l2e2_s1            82.2%  (1.4 min)
+[11/19] dreamer_selfplay_s1        vs ppo_liga_l2e3_s1            71.6%  (1.6 min)
+[12/19] dreamer_selfplay_s1        vs ppo_liga_l2e2_s1            79.5%  (1.8 min)
+[13/19] dreamer_liga_s1            vs ppo_liga_l2e3_s1            76.4%  (2.0 min)
+[14/19] dreamer_liga_s1            vs ppo_liga_l2e2_s1            81.4%  (2.2 min)
+[15/19] dreamer_vs_ppo_s1          vs ppo_liga_l2e3_s1            25.2%  (2.4 min)
+[16/19] dreamer_vs_ppo_s1          vs ppo_liga_l2e2_s1            33.6%  (2.6 min)
+[17/19] aleatorio                  vs ppo_liga_l2e3_s1            27.1%  (2.7 min)
+[18/19] aleatorio                  vs ppo_liga_l2e2_s1            39.3%  (2.8 min)
+[19/19] ppo_liga_l2e3_s1           vs ppo_liga_l2e2_s1            68.4%  (3.0 min)
+Terminated footsies server process (PID: 10042).
+
+Resultados guardados en resultados/torneo_l2_s1.csv
+
+% de victorias de la fila contra la columna (columnas numeradas como las filas)
+                                1        2        3        4        5        6        7        8        9       10       11
+ 1. dreamer_liga                —    27.6%    39.8%    51.0%    95.9%    55.5%    82.8%    76.4%    81.4%    80.8%    85.0%
+ 2. ppo_vs_dreamer          72.4%        —    72.4%    55.2%    61.1%    41.4%    47.1%    55.7%    64.4%    73.9%    87.1%
+ 3. dreamer_selfplay        60.2%    27.6%        —    47.2%    96.8%    52.2%    80.9%    71.6%    79.5%    77.2%    75.5%
+ 4. ppo_selfplay            49.0%    44.8%    52.8%        —    45.2%    27.4%    45.7%    48.9%    57.1%    63.8%    67.8%
+ 5. dreamer_vs_aleatorio     4.1%    38.9%     3.2%    54.8%        —    62.1%    72.3%    76.9%    82.2%    82.1%    89.1%
+ 6. ppo_liga                44.5%    58.6%    47.8%    72.6%    37.9%        —    41.0%    45.5%    54.7%    58.9%    55.5%
+ 7. ppo_vs_aleatorio        17.2%    52.9%    19.1%    54.3%    27.7%    59.0%        —    47.5%    76.0%    77.6%    74.0%
+ 8. ppo_liga_l2e3           23.6%    44.3%    28.4%    51.1%    23.1%    54.5%    52.5%        —    68.4%    72.9%    74.8%
+ 9. ppo_liga_l2e2           18.6%    35.6%    20.5%    42.9%    17.8%    45.3%    24.0%    31.6%        —    60.7%    66.4%
+10. aleatorio               19.2%    26.1%    22.8%    36.2%    17.9%    41.1%    22.4%    27.1%    39.3%        —    56.2%
+11. dreamer_vs_ppo          15.0%    12.9%    24.5%    32.2%    10.9%    44.5%    26.0%    25.2%    33.6%    43.8%        —
+
+Ranking                           rating   promedio vs agentes
+ 1. dreamer_liga                    +307                 66.1%
+ 2. ppo_vs_dreamer                  +298                 61.9%
+ 3. dreamer_selfplay                +294                 65.7%
+ 4. ppo_selfplay                    +187                 48.7%
+ 5. dreamer_vs_aleatorio            +174                 53.7%
+ 6. ppo_liga                        +158                 50.9%
+ 7. ppo_vs_aleatorio                +123                 47.5%
+ 8. ppo_liga_l2e3                   +118                 46.8%
+ 9. ppo_liga_l2e2                    +23                 33.6%
+10. aleatorio                         +0                     —
+11. dreamer_vs_ppo                   -34                 25.0%
+
+rating: tipo Elo (aleatorio = 0). promedio vs agentes: % de victorias promedio contra los demás modelos (sin contar al aleatorio).
